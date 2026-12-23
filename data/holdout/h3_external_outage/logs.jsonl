@@ -1,0 +1,64 @@
+{"timestamp": "2026-04-06T07:00:00Z", "service": "notify-queue", "level": "INFO", "message": "request completed in 70ms"}
+{"timestamp": "2026-04-06T07:22:00Z", "service": "notify-service", "level": "INFO", "message": "gc pause 16ms"}
+{"timestamp": "2026-04-06T07:45:00Z", "service": "notify-service", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-06T08:02:00Z", "service": "notify-queue", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-06T08:21:00Z", "service": "notify-queue", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-06T08:41:00Z", "service": "notify-queue", "level": "INFO", "message": "gc pause 23ms"}
+{"timestamp": "2026-04-06T09:01:00Z", "service": "smtp-relay-ext", "level": "ERROR", "message": "upstream unavailable: regional incident reported on provider status page", "source": "vendor-status-feed"}
+{"timestamp": "2026-04-06T09:01:00Z", "service": "notify-queue", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-06T09:02:00Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:02:24Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:02:41Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:03:06Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:03:24Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:03:43Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:04:05Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:04:30Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:04:53Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:05:16Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:05:33Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:05:58Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:06:22Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:06:45Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:07:05Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:07:30Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:07:53Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:08:15Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:08:37Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:08:56Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:09:21Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:09:46Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:10:02Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:10:21Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:10:42Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:11:01Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:11:24Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:11:46Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:12:01Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:12:25Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:12:50Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:13:11Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:13:30Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:13:50Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:14:13Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:14:38Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:14:56Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:15:12Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:15:27Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:15:47Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:16:06Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:16:24Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:16:40Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:17:00Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:17:16Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:17:41Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:18:01Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:18:19Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:18:42Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:19:01Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:19:21Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:19:36Z", "service": "notify-service", "level": "ERROR", "message": "circuit breaker open for smtp-relay-ext; failing fast"}
+{"timestamp": "2026-04-06T09:19:56Z", "service": "notify-service", "level": "ERROR", "message": "502 Bad Gateway from smtp-relay-ext while sending message"}
+{"timestamp": "2026-04-06T09:21:00Z", "service": "notify-queue", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-06T09:38:00Z", "service": "notify-service", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-06T10:00:00Z", "service": "notify-queue", "level": "INFO", "message": "gc pause 20ms"}

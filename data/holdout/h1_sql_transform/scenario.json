@@ -1,0 +1,15 @@
+{
+  "scenario_id": "h1_sql_transform",
+  "title": "Revenue dashboard stale",
+  "description": "dbt run failing",
+  "signal": {
+    "signal_id": "SIG-H1",
+    "title": "daily_revenue dashboard stale; dbt run failing",
+    "description": "",
+    "service": "dbt-runner",
+    "observed_at": "2026-04-02T06:30:00Z",
+    "metric": null,
+    "observed_value": null,
+    "baseline_value": null
+  }
+}

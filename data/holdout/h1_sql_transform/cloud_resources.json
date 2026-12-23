@@ -1,0 +1,24 @@
+[
+  {
+    "name": "dbt-runner",
+    "kind": "pipeline",
+    "depends_on": [
+      "bq-analytics"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "bq-analytics",
+    "kind": "bigquery",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "revenue-dashboard",
+    "kind": "service",
+    "depends_on": [
+      "dbt-runner"
+    ],
+    "state": "healthy"
+  }
+]

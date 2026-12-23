@@ -1,0 +1,15 @@
+{
+  "scenario_id": "s07_unfamiliar_disk_stall",
+  "title": "Analytics ingestion stalled",
+  "description": "Downstream analytics loader is lagging with an unusual mix of symptoms.",
+  "signal": {
+    "signal_id": "SIG-1007",
+    "title": "analytics-loader lag 40 minutes; ingest stalled",
+    "description": "Consumer lag alert, and writes to the aggregation tier look stuck.",
+    "service": "analytics-loader",
+    "observed_at": "2026-03-25T06:50:00Z",
+    "metric": "consumer_lag_min",
+    "observed_value": 40,
+    "baseline_value": 1
+  }
+}

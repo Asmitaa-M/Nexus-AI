@@ -1,0 +1,15 @@
+{
+  "scenario_id": "h7_deploy_memory",
+  "title": "Cart crash loops",
+  "description": "memory leak after release",
+  "signal": {
+    "signal_id": "SIG-H7",
+    "title": "cart-service pods crash looping; checkout errors",
+    "description": "",
+    "service": "cart-service",
+    "observed_at": "2026-04-14T16:40:00Z",
+    "metric": "restarts",
+    "observed_value": 25,
+    "baseline_value": 0
+  }
+}

@@ -1,0 +1,19 @@
+{"timestamp": "2026-04-12T01:00:00Z", "service": "exports-worker", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-12T01:21:00Z", "service": "exports-worker", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-12T01:43:00Z", "service": "exports-worker", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-12T02:05:00Z", "service": "exports-worker", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-12T02:23:00Z", "service": "datalake-bucket", "level": "INFO", "message": "request completed in 23ms"}
+{"timestamp": "2026-04-12T02:45:00Z", "service": "datalake-bucket", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-12T03:06:00Z", "service": "datalake-bucket", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-12T03:23:00Z", "service": "exports-worker", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-12T03:46:00Z", "service": "datalake-bucket", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-12T04:06:00Z", "service": "datalake-bucket", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-12T04:07:00Z", "service": "exports-worker", "level": "ERROR", "message": "Request failed with status 403 (AccessDenied): caller is not authorized to perform storage.objects.list on datalake-bucket"}
+{"timestamp": "2026-04-12T04:08:56Z", "service": "exports-worker", "level": "ERROR", "message": "Request failed with status 403 (AccessDenied): caller is not authorized to perform storage.objects.list on datalake-bucket"}
+{"timestamp": "2026-04-12T04:10:55Z", "service": "exports-worker", "level": "ERROR", "message": "Request failed with status 403 (AccessDenied): caller is not authorized to perform storage.objects.list on datalake-bucket"}
+{"timestamp": "2026-04-12T04:12:56Z", "service": "exports-worker", "level": "ERROR", "message": "Request failed with status 403 (AccessDenied): caller is not authorized to perform storage.objects.list on datalake-bucket"}
+{"timestamp": "2026-04-12T04:14:54Z", "service": "exports-worker", "level": "ERROR", "message": "Request failed with status 403 (AccessDenied): caller is not authorized to perform storage.objects.list on datalake-bucket"}
+{"timestamp": "2026-04-12T04:16:56Z", "service": "exports-worker", "level": "ERROR", "message": "Request failed with status 403 (AccessDenied): caller is not authorized to perform storage.objects.list on datalake-bucket"}
+{"timestamp": "2026-04-12T04:18:55Z", "service": "exports-worker", "level": "ERROR", "message": "Request failed with status 403 (AccessDenied): caller is not authorized to perform storage.objects.list on datalake-bucket"}
+{"timestamp": "2026-04-12T04:25:00Z", "service": "datalake-bucket", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-12T04:46:00Z", "service": "exports-worker", "level": "INFO", "message": "heartbeat received"}

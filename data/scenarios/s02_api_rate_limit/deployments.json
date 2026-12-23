@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-03-12T12:10:00Z",
+    "service": "checkout-api",
+    "version": "3.8.0",
+    "previous_version": "3.7.4",
+    "status": "success",
+    "author": "ci",
+    "description": "Add gift-card support."
+  }
+]

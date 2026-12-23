@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-03-27T13:58:00Z",
+    "service": "orders-api",
+    "version": "6.0.1",
+    "previous_version": "6.0.0",
+    "status": "success",
+    "author": "ci",
+    "description": "Patch release."
+  }
+]

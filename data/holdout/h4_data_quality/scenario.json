@@ -1,0 +1,15 @@
+{
+  "scenario_id": "h4_data_quality",
+  "title": "Feature store stale",
+  "description": "row count drop",
+  "signal": {
+    "signal_id": "SIG-H4",
+    "title": "feature-pipeline output row count dropped 90%",
+    "description": "",
+    "service": "feature-pipeline",
+    "observed_at": "2026-04-08T05:40:00Z",
+    "metric": "feature_rows",
+    "observed_value": 4800,
+    "baseline_value": 48000
+  }
+}

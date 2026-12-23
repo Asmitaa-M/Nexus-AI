@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp": "2026-03-20T20:30:00Z",
+    "id": "NET-482",
+    "title": "Tighten firewall rules in prod VPC",
+    "description": "Remove stale ranges from ingress rules.",
+    "status": "in_progress",
+    "service": "fw-allow-sql-ingress"
+  }
+]

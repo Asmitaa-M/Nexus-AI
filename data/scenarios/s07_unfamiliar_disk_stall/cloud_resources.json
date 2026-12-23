@@ -1,0 +1,31 @@
+[
+  {
+    "name": "analytics-loader",
+    "kind": "service",
+    "depends_on": [
+      "log-aggregator",
+      "pubsub-ingest"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "log-aggregator",
+    "kind": "service",
+    "depends_on": [
+      "persistent-disk-agg"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "persistent-disk-agg",
+    "kind": "disk",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "pubsub-ingest",
+    "kind": "pubsub",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]

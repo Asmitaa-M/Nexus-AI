@@ -1,0 +1,61 @@
+{"timestamp": "2026-03-25T00:00:00Z", "service": "log-aggregator", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-25T00:21:00Z", "service": "log-aggregator", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-25T00:44:00Z", "service": "log-aggregator", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-25T01:04:00Z", "service": "pubsub-ingest", "level": "INFO", "message": "gc pause 14ms"}
+{"timestamp": "2026-03-25T01:23:00Z", "service": "analytics-loader", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-25T01:43:00Z", "service": "log-aggregator", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-25T02:01:00Z", "service": "analytics-loader", "level": "INFO", "message": "request completed in 60ms"}
+{"timestamp": "2026-03-25T02:22:00Z", "service": "analytics-loader", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-25T02:44:00Z", "service": "pubsub-ingest", "level": "INFO", "message": "gc pause 30ms"}
+{"timestamp": "2026-03-25T03:07:00Z", "service": "pubsub-ingest", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-25T03:29:00Z", "service": "log-aggregator", "level": "INFO", "message": "request completed in 24ms"}
+{"timestamp": "2026-03-25T03:51:00Z", "service": "analytics-loader", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-25T04:10:00Z", "service": "log-aggregator", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-25T04:28:00Z", "service": "pubsub-ingest", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-25T04:49:00Z", "service": "pubsub-ingest", "level": "INFO", "message": "request completed in 83ms"}
+{"timestamp": "2026-03-25T05:06:00Z", "service": "log-aggregator", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-25T05:27:00Z", "service": "analytics-loader", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-25T05:44:00Z", "service": "pubsub-ingest", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-25T06:04:00Z", "service": "analytics-loader", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-25T06:21:00Z", "service": "pubsub-ingest", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-25T06:40:00Z", "service": "analytics-loader", "level": "INFO", "message": "gc pause 7ms"}
+{"timestamp": "2026-03-25T06:41:00Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:41:25Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:41:59Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:42:34Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:43:04Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:43:37Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:44:10Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:44:42Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:45:17Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:45:42Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:46:15Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:46:48Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:47:21Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:47:56Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:48:00Z", "service": "analytics-loader", "level": "ERROR", "message": "source read stalled: log-aggregator batch not available; consumer lag 40m"}
+{"timestamp": "2026-03-25T06:48:25Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:48:51Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:48:59Z", "service": "analytics-loader", "level": "ERROR", "message": "source read stalled: log-aggregator batch not available; consumer lag 40m"}
+{"timestamp": "2026-03-25T06:49:23Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:49:55Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:50:04Z", "service": "analytics-loader", "level": "ERROR", "message": "source read stalled: log-aggregator batch not available; consumer lag 40m"}
+{"timestamp": "2026-03-25T06:50:20Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:50:55Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:51:06Z", "service": "analytics-loader", "level": "ERROR", "message": "source read stalled: log-aggregator batch not available; consumer lag 40m"}
+{"timestamp": "2026-03-25T06:51:21Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:51:50Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:52:08Z", "service": "analytics-loader", "level": "ERROR", "message": "source read stalled: log-aggregator batch not available; consumer lag 40m"}
+{"timestamp": "2026-03-25T06:52:21Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:52:47Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:53:06Z", "service": "analytics-loader", "level": "ERROR", "message": "source read stalled: log-aggregator batch not available; consumer lag 40m"}
+{"timestamp": "2026-03-25T06:53:21Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:53:56Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:54:09Z", "service": "analytics-loader", "level": "ERROR", "message": "source read stalled: log-aggregator batch not available; consumer lag 40m"}
+{"timestamp": "2026-03-25T06:54:25Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:55:00Z", "service": "log-aggregator", "level": "ERROR", "message": "write failed: No space left on device (ENOSPC) on /var/log/agg"}
+{"timestamp": "2026-03-25T06:55:10Z", "service": "analytics-loader", "level": "ERROR", "message": "source read stalled: log-aggregator batch not available; consumer lag 40m"}
+{"timestamp": "2026-03-25T06:56:10Z", "service": "analytics-loader", "level": "ERROR", "message": "source read stalled: log-aggregator batch not available; consumer lag 40m"}
+{"timestamp": "2026-03-25T06:57:14Z", "service": "analytics-loader", "level": "ERROR", "message": "source read stalled: log-aggregator batch not available; consumer lag 40m"}
+{"timestamp": "2026-03-25T07:02:00Z", "service": "analytics-loader", "level": "INFO", "message": "request completed in 56ms"}
+{"timestamp": "2026-03-25T07:24:00Z", "service": "analytics-loader", "level": "INFO", "message": "gc pause 18ms"}

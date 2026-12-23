@@ -1,0 +1,30 @@
+[
+  {
+    "name": "checkout-api",
+    "kind": "service",
+    "depends_on": [
+      "payment-gateway-ext",
+      "orders-db",
+      "redis-cache"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "payment-gateway-ext",
+    "kind": "external_api",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "orders-db",
+    "kind": "cloud_sql",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "redis-cache",
+    "kind": "memorystore",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]

@@ -1,0 +1,80 @@
+{"timestamp": "2026-03-15T08:00:00Z", "service": "auth-service", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-15T08:16:00Z", "service": "auth-service", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-15T08:33:00Z", "service": "api-gateway", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-15T08:46:00Z", "service": "auth-service", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-15T09:00:00Z", "service": "profiles-db", "level": "WARNING", "message": "slow query 1.2s on table profile_preferences"}
+{"timestamp": "2026-03-15T09:02:00Z", "service": "user-profile-service", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-15T09:14:00Z", "service": "profiles-db", "level": "INFO", "message": "request completed in 44ms"}
+{"timestamp": "2026-03-15T09:31:00Z", "service": "api-gateway", "level": "INFO", "message": "gc pause 20ms"}
+{"timestamp": "2026-03-15T09:44:00Z", "service": "auth-service", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-15T09:59:00Z", "service": "auth-service", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-15T10:16:00Z", "service": "profiles-db", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-15T10:27:00Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:27:07Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:27:17Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:27:27Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:27:35Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:27:51Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:28:00Z", "service": "api-gateway", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-15T10:28:07Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:28:18Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:28:34Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:28:49Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:29:02Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:29:11Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:29:24Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:29:38Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:29:54Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:30:02Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:30:13Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:30:28Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:30:43Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:31:00Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:31:07Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:31:23Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:31:31Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:31:44Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:31:53Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:32:07Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:32:18Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:32:25Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:32:41Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:32:58Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:33:11Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:33:22Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:33:29Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:33:39Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:33:49Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:34:01Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:34:10Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:34:19Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:34:29Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:34:45Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:34:56Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:35:04Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:35:14Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:35:29Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:35:46Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:35:57Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:36:12Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:36:22Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:36:29Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:36:40Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:36:51Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:37:08Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:37:17Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:37:29Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:37:37Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:37:54Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:38:08Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:38:17Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:38:28Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:38:43Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:38:52Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:39:00Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:39:17Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:39:34Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:39:43Z", "service": "user-profile-service", "level": "ERROR", "message": "java.lang.NullPointerException at ProfileMapper.mapAddress(ProfileMapper.java:88)"}
+{"timestamp": "2026-03-15T10:39:57Z", "service": "user-profile-service", "level": "ERROR", "message": "Unhandled exception in GET /v1/profile: NullPointerException"}
+{"timestamp": "2026-03-15T10:44:00Z", "service": "profiles-db", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-15T10:57:00Z", "service": "api-gateway", "level": "INFO", "message": "request completed in 84ms"}

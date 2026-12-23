@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-03-12T13:30:00Z",
+    "resource": "checkout-api",
+    "change_type": "runtime_setting",
+    "actor": "sre-oncall",
+    "description": "retry_max_attempts changed from 2 to 3 for outbound payment calls."
+  }
+]

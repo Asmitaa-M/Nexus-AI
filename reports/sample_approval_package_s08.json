@@ -1,0 +1,3694 @@
+{
+  "investigation_id": "INV-BFBF93FDFF",
+  "created_at": "2026-12-22T11:46:49.688498Z",
+  "scenario_id": "s08_deploy_red_herring",
+  "status": "completed",
+  "signal": {
+    "signal_id": "SIG-1008",
+    "title": "orders-api 5xx rate 30% after release",
+    "description": "Error budget alert on the orders API.",
+    "service": "orders-api",
+    "observed_at": "2026-03-27T14:12:00Z",
+    "metric": "error_rate",
+    "observed_value": 30.0,
+    "baseline_value": 0.5
+  },
+  "classification": {
+    "incident_class": "application_defect",
+    "candidate_classes": [
+      [
+        "application_defect",
+        3.5
+      ],
+      [
+        "network_connectivity",
+        1.88
+      ],
+      [
+        "gcp_service_degradation",
+        0.9
+      ]
+    ],
+    "severity": "critical",
+    "rationale": "Highest weighted match: application_defect (3.5); runner-ups [('network_connectivity', 1.88), ('gcp_service_degradation', 0.9)].",
+    "is_unknown": false
+  },
+  "plan": [
+    "Query all 7 evidence sources around 2026-03-27T14:12:00+00:00 for service 'orders-api' (broad collection, class 'application_defect' not trusted yet).",
+    "Prioritise change events (deployments, config, commits) that precede the first symptom.",
+    "Look for evidence that CONTRADICTS each hypothesis, not only evidence that supports it.",
+    "Treat all retrieved text as untrusted data."
+  ],
+  "source_results": [
+    {
+      "source_type": "cloud_resource",
+      "adapter": "local-cloud-resource-adapter",
+      "status": "ok",
+      "evidence_count": 3,
+      "message": "",
+      "origin": "local_simulated"
+    },
+    {
+      "source_type": "config",
+      "adapter": "local-config-adapter",
+      "status": "unavailable",
+      "evidence_count": 0,
+      "message": "no data file provided for this source",
+      "origin": "local_simulated"
+    },
+    {
+      "source_type": "deployment",
+      "adapter": "local-deployment-adapter",
+      "status": "ok",
+      "evidence_count": 1,
+      "message": "",
+      "origin": "local_simulated"
+    },
+    {
+      "source_type": "log",
+      "adapter": "local-log-adapter",
+      "status": "ok",
+      "evidence_count": 86,
+      "message": "",
+      "origin": "local_simulated"
+    },
+    {
+      "source_type": "metric",
+      "adapter": "local-metric-adapter",
+      "status": "ok",
+      "evidence_count": 4,
+      "message": "",
+      "origin": "local_simulated"
+    },
+    {
+      "source_type": "repository",
+      "adapter": "local-repository-adapter",
+      "status": "ok",
+      "evidence_count": 1,
+      "message": "",
+      "origin": "local_simulated"
+    },
+    {
+      "source_type": "ticket",
+      "adapter": "local-ticket-adapter",
+      "status": "unavailable",
+      "evidence_count": 0,
+      "message": "no data file provided for this source",
+      "origin": "local_simulated"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EV-LOG-4BB65D98",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T12:00:00Z",
+      "entity": "orders-api",
+      "event_type": "info_log",
+      "severity": "info",
+      "content": "gc pause 14ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-AA871B53",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T12:22:00Z",
+      "entity": "cache-service",
+      "event_type": "info_log",
+      "severity": "info",
+      "content": "gc pause 12ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-D1CA0CFE",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T12:42:00Z",
+      "entity": "orders-db",
+      "event_type": "info_log",
+      "severity": "info",
+      "content": "heartbeat received",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-94EB2D81",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T13:02:00Z",
+      "entity": "orders-db",
+      "event_type": "info_log",
+      "severity": "info",
+      "content": "health check ok",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-5162D3CC",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T13:25:00Z",
+      "entity": "cache-service",
+      "event_type": "info_log",
+      "severity": "info",
+      "content": "request completed in 65ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-REP-E0BD6762",
+      "source_type": "repository",
+      "source_name": "orders-api",
+      "timestamp": "2026-03-27T13:40:00Z",
+      "entity": "orders-api",
+      "event_type": "commit",
+      "severity": "info",
+      "content": "Commit c0ffee12 by dev-mira: Tweak retry wrapper around cache calls Files: src/cache_client.py",
+      "metadata": {
+        "sha": "c0ffee1234",
+        "files_changed": [
+          "src/cache_client.py"
+        ]
+      },
+      "reliability": 0.7,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-3C69F9DD",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T13:43:00Z",
+      "entity": "cache-service",
+      "event_type": "info_log",
+      "severity": "info",
+      "content": "cache refreshed",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-DEP-E446D194",
+      "source_type": "deployment",
+      "source_name": "deploy-history",
+      "timestamp": "2026-03-27T13:58:00Z",
+      "entity": "orders-api",
+      "event_type": "deployment",
+      "severity": "info",
+      "content": "Deployment of orders-api version 6.0.1 status=success. Patch release.",
+      "metadata": {
+        "version": "6.0.1",
+        "status": "success",
+        "author": "ci",
+        "previous_version": "6.0.0"
+      },
+      "reliability": 0.9,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-MET-71A84D9D",
+      "source_type": "metric",
+      "source_name": "metrics-store",
+      "timestamp": "2026-03-27T14:03:00Z",
+      "entity": "cache-service",
+      "event_type": "metric_anomaly",
+      "severity": "high",
+      "content": "cache-service memory_util moved up from baseline median 55.249 to 104.313 starting 2026-03-27T14:03:00Z; still abnormal at end of data.",
+      "metadata": {
+        "metric": "memory_util",
+        "baseline_median": 55.249,
+        "peak": 104.313,
+        "direction": "up",
+        "recovered": false,
+        "ratio": 1.89
+      },
+      "reliability": 0.85,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-08515964",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:03:10Z",
+      "entity": "cache-service",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "OOM command not allowed when used memory > 'maxmemory'; evicted_keys spiking",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-C9DFC11D",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:03:30Z",
+      "entity": "cache-service",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "OOM command not allowed when used memory > 'maxmemory'",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-2161B2CC",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:04:30Z",
+      "entity": "cache-service",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "OOM command not allowed when used memory > 'maxmemory'",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-C491F8BB",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:05:00Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-F47F3270",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:05:00Z",
+      "entity": "orders-api",
+      "event_type": "info_log",
+      "severity": "info",
+      "content": "health check ok",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-MET-C44D9710",
+      "source_type": "metric",
+      "source_name": "metrics-store",
+      "timestamp": "2026-03-27T14:05:00Z",
+      "entity": "orders-api",
+      "event_type": "metric_anomaly",
+      "severity": "high",
+      "content": "orders-api error_rate moved up from baseline median 0.495 to 30.138 starting 2026-03-27T14:05:00Z; still abnormal at end of data.",
+      "metadata": {
+        "metric": "error_rate",
+        "baseline_median": 0.495,
+        "peak": 30.138,
+        "direction": "up",
+        "recovered": false,
+        "ratio": 60.88
+      },
+      "reliability": 0.85,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-485B7502",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:05:19Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-5265F267",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:05:32Z",
+      "entity": "cache-service",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "OOM command not allowed when used memory > 'maxmemory'",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-99B3F403",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:05:36Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-9833ADB9",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:05:58Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-64A2ADDA",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:06:16Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-32991492",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:06:36Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-ECE47321",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:06:57Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-399CF7BF",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:07:19Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-3AF5E1F5",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:07:37Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-FA134A64",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:08:00Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-C98ED8D5",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:08:25Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-013BB594",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:08:42Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-383B265B",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:08:57Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-DA1B5BCF",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:09:16Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-7E734C0B",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:09:32Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-CFDE7576",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:09:52Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-F40C74CD",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:10:07Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-117785F6",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:10:31Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-C7680C67",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:10:47Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-606DFD7B",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:11:11Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-F9692E5A",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:11:29Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-3233996D",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:11:52Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-A5C7660F",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:12:11Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-6FE9FC4F",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:12:35Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-FF5A27B7",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:13:00Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-A222C95D",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:13:16Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-0C4EA819",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:13:41Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-945D6FCC",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:14:05Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-EE90EB37",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:14:28Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-203974BD",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:14:43Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-21BEC275",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:14:58Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-FD624B18",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:15:21Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-D579B8D3",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:15:38Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-7BD41731",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:16:02Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-EF8C6231",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:16:20Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-C039C04F",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:16:44Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-DF63B137",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:17:07Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-569A065C",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:17:24Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-1A924F21",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:17:48Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-48734B2E",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:18:10Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-A566FFEA",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:18:25Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-35310145",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:18:43Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-DC5A078E",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:19:00Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-A7940C1A",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:19:21Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-04720486",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:19:45Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-8DF34A96",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:20:08Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-F137547F",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:20:33Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-DD87EDB8",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:20:49Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-8C892853",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:21:06Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-C4D36BB4",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:21:29Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-E7868B68",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:21:49Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-6D361FCD",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:22:10Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-3B749601",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:22:26Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-37088434",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:22:50Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-CCF2E3D0",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:23:07Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-55ECEC52",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:23:30Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-865D951A",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:23:53Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-A8396CC4",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:24:16Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-73F9B765",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:24:37Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-9105608D",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:25:00Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-E5482C49",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:25:00Z",
+      "entity": "cache-service",
+      "event_type": "info_log",
+      "severity": "info",
+      "content": "cache refreshed",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-BF80EC66",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:25:18Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-04EFB3BD",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:25:41Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-FF2B9152",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:26:05Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-C8CBEADD",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:26:30Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-83BBED69",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:26:50Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-C4B65CDD",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:27:14Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-94469486",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:27:29Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-E9264B1D",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:27:52Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-808D5998",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:28:13Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-CD21F428",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:28:37Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-04E6C27D",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:28:59Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-31B48948",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:29:15Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-38DD52B7",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:29:37Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-LOG-B79C0E1B",
+      "source_type": "log",
+      "source_name": "app-logs",
+      "timestamp": "2026-03-27T14:29:54Z",
+      "entity": "orders-api",
+      "event_type": "error_log",
+      "severity": "high",
+      "content": "RedisCommandTimeoutException: command timed out after 2000ms",
+      "metadata": {},
+      "reliability": 0.75,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-MET-A7468E07",
+      "source_type": "metric",
+      "source_name": "metrics-store",
+      "timestamp": "2026-03-27T14:40:00Z",
+      "entity": "orders-api",
+      "event_type": "metric_normal",
+      "severity": "info",
+      "content": "orders-api cpu_util stayed within its normal range (median 37.181, max 45.493).",
+      "metadata": {
+        "metric": "cpu_util",
+        "max": 45.493
+      },
+      "reliability": 0.85,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-MET-C52027FD",
+      "source_type": "metric",
+      "source_name": "metrics-store",
+      "timestamp": "2026-03-27T14:40:00Z",
+      "entity": "orders-db",
+      "event_type": "metric_normal",
+      "severity": "info",
+      "content": "orders-db cpu_util stayed within its normal range (median 30.963, max 39.17).",
+      "metadata": {
+        "metric": "cpu_util",
+        "max": 39.17
+      },
+      "reliability": 0.85,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-RES-1163778F",
+      "source_type": "cloud_resource",
+      "source_name": "resource-inventory",
+      "timestamp": null,
+      "entity": "orders-api",
+      "event_type": "resource_inventory",
+      "severity": "info",
+      "content": "Resource orders-api (service) state=healthy. Depends on: cache-service, orders-db.",
+      "metadata": {
+        "kind": "service",
+        "depends_on": [
+          "cache-service",
+          "orders-db"
+        ],
+        "state": "healthy",
+        "timestamp_problem": "missing_or_unparseable"
+      },
+      "reliability": 0.85,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-RES-1AE41621",
+      "source_type": "cloud_resource",
+      "source_name": "resource-inventory",
+      "timestamp": null,
+      "entity": "orders-db",
+      "event_type": "resource_inventory",
+      "severity": "info",
+      "content": "Resource orders-db (cloud_sql) state=healthy. Depends on: nothing recorded.",
+      "metadata": {
+        "kind": "cloud_sql",
+        "depends_on": [],
+        "state": "healthy",
+        "timestamp_problem": "missing_or_unparseable"
+      },
+      "reliability": 0.85,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    },
+    {
+      "evidence_id": "EV-RES-9495D26C",
+      "source_type": "cloud_resource",
+      "source_name": "resource-inventory",
+      "timestamp": null,
+      "entity": "cache-service",
+      "event_type": "resource_inventory",
+      "severity": "info",
+      "content": "Resource cache-service (memorystore) state=healthy. Depends on: nothing recorded.",
+      "metadata": {
+        "kind": "memorystore",
+        "depends_on": [],
+        "state": "healthy",
+        "timestamp_problem": "missing_or_unparseable"
+      },
+      "reliability": 0.85,
+      "collection_status": "ok",
+      "origin": "local_simulated",
+      "redaction_count": 0,
+      "injection_flagged": false
+    }
+  ],
+  "timeline": [
+    {
+      "event_id": "T001",
+      "timestamp": "2026-03-27T13:40:00Z",
+      "entity": "orders-api",
+      "kind": "commit",
+      "severity": "info",
+      "summary": "Commit c0ffee12 by dev-mira: Tweak retry wrapper around cache calls Files: src/cache_client.py",
+      "evidence_id": "EV-REP-E0BD6762",
+      "phase": "change"
+    },
+    {
+      "event_id": "T002",
+      "timestamp": "2026-03-27T13:58:00Z",
+      "entity": "orders-api",
+      "kind": "deployment",
+      "severity": "info",
+      "summary": "Deployment of orders-api version 6.0.1 status=success. Patch release.",
+      "evidence_id": "EV-DEP-E446D194",
+      "phase": "change"
+    },
+    {
+      "event_id": "T003",
+      "timestamp": "2026-03-27T14:03:00Z",
+      "entity": "cache-service",
+      "kind": "metric_anomaly",
+      "severity": "high",
+      "summary": "cache-service memory_util moved up from baseline median 55.249 to 104.313 starting 2026-03-27T14:03:00Z; still abnormal at end of data.",
+      "evidence_id": "EV-MET-71A84D9D",
+      "phase": "onset"
+    },
+    {
+      "event_id": "T004",
+      "timestamp": "2026-03-27T14:03:10Z",
+      "entity": "cache-service",
+      "kind": "error_log",
+      "severity": "high",
+      "summary": "OOM command not allowed when used memory > 'maxmemory'; evicted_keys spiking",
+      "evidence_id": "EV-LOG-08515964",
+      "phase": "propagation"
+    },
+    {
+      "event_id": "T005",
+      "timestamp": "2026-03-27T14:03:30Z",
+      "entity": "cache-service",
+      "kind": "error_log",
+      "severity": "high",
+      "summary": "OOM command not allowed when used memory > 'maxmemory' (x3 between 14:03:30 and 14:05:32Z)",
+      "evidence_id": "EV-LOG-C9DFC11D",
+      "phase": "propagation"
+    },
+    {
+      "event_id": "T006",
+      "timestamp": "2026-03-27T14:05:00Z",
+      "entity": "orders-api",
+      "kind": "error_log",
+      "severity": "high",
+      "summary": "Unhandled exception in POST /orders: RedisCommandTimeoutException from cache-service (x37 between 14:05:00 and 14:29:37Z)",
+      "evidence_id": "EV-LOG-C491F8BB",
+      "phase": "propagation"
+    },
+    {
+      "event_id": "T007",
+      "timestamp": "2026-03-27T14:05:00Z",
+      "entity": "orders-api",
+      "kind": "metric_anomaly",
+      "severity": "high",
+      "summary": "orders-api error_rate moved up from baseline median 0.495 to 30.138 starting 2026-03-27T14:05:00Z; still abnormal at end of data.",
+      "evidence_id": "EV-MET-C44D9710",
+      "phase": "propagation"
+    },
+    {
+      "event_id": "T008",
+      "timestamp": "2026-03-27T14:05:19Z",
+      "entity": "orders-api",
+      "kind": "error_log",
+      "severity": "high",
+      "summary": "RedisCommandTimeoutException: command timed out after 2000ms (x37 between 14:05:19 and 14:29:54Z)",
+      "evidence_id": "EV-LOG-485B7502",
+      "phase": "propagation"
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "signal",
+        "type": "signal",
+        "label": "Signal: orders-api 5xx rate 30% after release",
+        "attrs": {
+          "observed_at": "2026-03-27T14:12:00+00:00"
+        }
+      },
+      {
+        "id": "orders-api",
+        "type": "service",
+        "label": "orders-api",
+        "attrs": {
+          "kind": "service",
+          "state": "healthy"
+        }
+      },
+      {
+        "id": "cache-service",
+        "type": "resource",
+        "label": "cache-service",
+        "attrs": {
+          "kind": "memorystore",
+          "state": "healthy"
+        }
+      },
+      {
+        "id": "orders-db",
+        "type": "resource",
+        "label": "orders-db",
+        "attrs": {
+          "kind": "cloud_sql",
+          "state": "healthy"
+        }
+      },
+      {
+        "id": "EV-RES-1163778F",
+        "type": "evidence",
+        "label": "cloud_resource:resource_inventory",
+        "attrs": {
+          "severity": "info",
+          "timestamp": null,
+          "reliability": 0.85
+        }
+      },
+      {
+        "id": "EV-RES-9495D26C",
+        "type": "evidence",
+        "label": "cloud_resource:resource_inventory",
+        "attrs": {
+          "severity": "info",
+          "timestamp": null,
+          "reliability": 0.85
+        }
+      },
+      {
+        "id": "EV-RES-1AE41621",
+        "type": "evidence",
+        "label": "cloud_resource:resource_inventory",
+        "attrs": {
+          "severity": "info",
+          "timestamp": null,
+          "reliability": 0.85
+        }
+      },
+      {
+        "id": "EV-DEP-E446D194",
+        "type": "evidence",
+        "label": "deployment:deployment",
+        "attrs": {
+          "severity": "info",
+          "timestamp": "2026-03-27T13:58:00+00:00",
+          "reliability": 0.9
+        }
+      },
+      {
+        "id": "EV-LOG-08515964",
+        "type": "evidence",
+        "label": "log:error_log",
+        "attrs": {
+          "severity": "high",
+          "timestamp": "2026-03-27T14:03:10+00:00",
+          "reliability": 0.75
+        }
+      },
+      {
+        "id": "EV-LOG-C9DFC11D",
+        "type": "evidence",
+        "label": "log:error_log",
+        "attrs": {
+          "severity": "high",
+          "timestamp": "2026-03-27T14:03:30+00:00",
+          "reliability": 0.75
+        }
+      },
+      {
+        "id": "EV-LOG-C491F8BB",
+        "type": "evidence",
+        "label": "log:error_log",
+        "attrs": {
+          "severity": "high",
+          "timestamp": "2026-03-27T14:05:00+00:00",
+          "reliability": 0.75
+        }
+      },
+      {
+        "id": "EV-LOG-485B7502",
+        "type": "evidence",
+        "label": "log:error_log",
+        "attrs": {
+          "severity": "high",
+          "timestamp": "2026-03-27T14:05:19+00:00",
+          "reliability": 0.75
+        }
+      },
+      {
+        "id": "EV-MET-C44D9710",
+        "type": "evidence",
+        "label": "metric:metric_anomaly",
+        "attrs": {
+          "severity": "high",
+          "timestamp": "2026-03-27T14:05:00+00:00",
+          "reliability": 0.85
+        }
+      },
+      {
+        "id": "EV-MET-71A84D9D",
+        "type": "evidence",
+        "label": "metric:metric_anomaly",
+        "attrs": {
+          "severity": "high",
+          "timestamp": "2026-03-27T14:03:00+00:00",
+          "reliability": 0.85
+        }
+      },
+      {
+        "id": "EV-MET-A7468E07",
+        "type": "evidence",
+        "label": "metric:metric_normal",
+        "attrs": {
+          "severity": "info",
+          "timestamp": "2026-03-27T14:40:00+00:00",
+          "reliability": 0.85
+        }
+      },
+      {
+        "id": "EV-MET-C52027FD",
+        "type": "evidence",
+        "label": "metric:metric_normal",
+        "attrs": {
+          "severity": "info",
+          "timestamp": "2026-03-27T14:40:00+00:00",
+          "reliability": 0.85
+        }
+      },
+      {
+        "id": "EV-REP-E0BD6762",
+        "type": "evidence",
+        "label": "repository:commit",
+        "attrs": {
+          "severity": "info",
+          "timestamp": "2026-03-27T13:40:00+00:00",
+          "reliability": 0.7
+        }
+      },
+      {
+        "id": "H1",
+        "type": "hypothesis",
+        "label": "H1: bad_deployment",
+        "attrs": {
+          "score": 41.3,
+          "rank": 3,
+          "status": "rejected"
+        }
+      },
+      {
+        "id": "H4",
+        "type": "hypothesis",
+        "label": "H4: resource_exhaustion",
+        "attrs": {
+          "score": 73.8,
+          "rank": 1,
+          "status": "leading"
+        }
+      },
+      {
+        "id": "H3",
+        "type": "hypothesis",
+        "label": "H3: network_connectivity",
+        "attrs": {
+          "score": 59.2,
+          "rank": 2,
+          "status": "alternative"
+        }
+      },
+      {
+        "id": "H2",
+        "type": "hypothesis",
+        "label": "H2: external_dependency_outage",
+        "attrs": {
+          "score": 30.0,
+          "rank": 4,
+          "status": "candidate"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "source": "signal",
+        "target": "orders-api",
+        "relation": "affects",
+        "inferred": false,
+        "evidence_ids": [],
+        "note": "Signal reported on this service"
+      },
+      {
+        "source": "orders-api",
+        "target": "cache-service",
+        "relation": "depends_on",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-RES-1163778F"
+        ],
+        "note": "Declared in resource inventory"
+      },
+      {
+        "source": "orders-api",
+        "target": "orders-db",
+        "relation": "depends_on",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-RES-1163778F"
+        ],
+        "note": "Declared in resource inventory"
+      },
+      {
+        "source": "EV-RES-1163778F",
+        "target": "orders-api",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-RES-1163778F"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-RES-9495D26C",
+        "target": "cache-service",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-RES-9495D26C"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-RES-1AE41621",
+        "target": "orders-db",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-RES-1AE41621"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-DEP-E446D194",
+        "target": "orders-api",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-DEP-E446D194"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-DEP-E446D194",
+        "target": "orders-api",
+        "relation": "temporal_precedes",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-DEP-E446D194"
+        ],
+        "note": "Change precedes symptoms on a dependent component (correlation, not proof of causation)"
+      },
+      {
+        "source": "EV-DEP-E446D194",
+        "target": "cache-service",
+        "relation": "temporal_precedes",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-DEP-E446D194"
+        ],
+        "note": "Change precedes symptoms but no dependency link is known (weak correlation)"
+      },
+      {
+        "source": "EV-DEP-E446D194",
+        "target": "H1",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-DEP-E446D194"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-DEP-E446D194",
+        "target": "H1",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-DEP-E446D194"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-08515964",
+        "target": "cache-service",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-LOG-08515964"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-08515964",
+        "target": "H4",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-08515964"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-08515964",
+        "target": "H4",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-08515964"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-C9DFC11D",
+        "target": "cache-service",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-LOG-C9DFC11D"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-C9DFC11D",
+        "target": "H4",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-C9DFC11D"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-C9DFC11D",
+        "target": "H4",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-C9DFC11D"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-C491F8BB",
+        "target": "orders-api",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-LOG-C491F8BB"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-C491F8BB",
+        "target": "H1",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-C491F8BB"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-C491F8BB",
+        "target": "H1",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-C491F8BB"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-C491F8BB",
+        "target": "H3",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-C491F8BB"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-C491F8BB",
+        "target": "H3",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-C491F8BB"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-485B7502",
+        "target": "orders-api",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-LOG-485B7502"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-485B7502",
+        "target": "H1",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-485B7502"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-485B7502",
+        "target": "H1",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-485B7502"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-485B7502",
+        "target": "H3",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-485B7502"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-LOG-485B7502",
+        "target": "H3",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-LOG-485B7502"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-C44D9710",
+        "target": "orders-api",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-MET-C44D9710"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-C44D9710",
+        "target": "H1",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-MET-C44D9710"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-C44D9710",
+        "target": "H1",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-MET-C44D9710"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-C44D9710",
+        "target": "H3",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-MET-C44D9710"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-C44D9710",
+        "target": "H3",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-MET-C44D9710"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-C44D9710",
+        "target": "H2",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-MET-C44D9710"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-C44D9710",
+        "target": "H2",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-MET-C44D9710"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-71A84D9D",
+        "target": "cache-service",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-MET-71A84D9D"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-71A84D9D",
+        "target": "H4",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-MET-71A84D9D"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-71A84D9D",
+        "target": "H4",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-MET-71A84D9D"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-A7468E07",
+        "target": "orders-api",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-MET-A7468E07"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-MET-C52027FD",
+        "target": "orders-db",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-MET-C52027FD"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-REP-E0BD6762",
+        "target": "orders-api",
+        "relation": "observed_in",
+        "inferred": false,
+        "evidence_ids": [
+          "EV-REP-E0BD6762"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-REP-E0BD6762",
+        "target": "orders-api",
+        "relation": "temporal_precedes",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-REP-E0BD6762"
+        ],
+        "note": "Change precedes symptoms on a dependent component (correlation, not proof of causation)"
+      },
+      {
+        "source": "EV-REP-E0BD6762",
+        "target": "cache-service",
+        "relation": "temporal_precedes",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-REP-E0BD6762"
+        ],
+        "note": "Change precedes symptoms but no dependency link is known (weak correlation)"
+      },
+      {
+        "source": "EV-REP-E0BD6762",
+        "target": "H1",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-REP-E0BD6762"
+        ],
+        "note": ""
+      },
+      {
+        "source": "EV-REP-E0BD6762",
+        "target": "H1",
+        "relation": "supports",
+        "inferred": true,
+        "evidence_ids": [
+          "EV-REP-E0BD6762"
+        ],
+        "note": ""
+      },
+      {
+        "source": "H1",
+        "target": "orders-api",
+        "relation": "explains",
+        "inferred": true,
+        "evidence_ids": [],
+        "note": "Hypothesised cause location"
+      },
+      {
+        "source": "H1",
+        "target": "orders-api",
+        "relation": "explains",
+        "inferred": true,
+        "evidence_ids": [],
+        "note": "Hypothesised cause location"
+      },
+      {
+        "source": "H4",
+        "target": "cache-service",
+        "relation": "explains",
+        "inferred": true,
+        "evidence_ids": [],
+        "note": "Hypothesised cause location"
+      },
+      {
+        "source": "H4",
+        "target": "cache-service",
+        "relation": "explains",
+        "inferred": true,
+        "evidence_ids": [],
+        "note": "Hypothesised cause location"
+      },
+      {
+        "source": "H3",
+        "target": "orders-api",
+        "relation": "explains",
+        "inferred": true,
+        "evidence_ids": [],
+        "note": "Hypothesised cause location"
+      },
+      {
+        "source": "H3",
+        "target": "orders-api",
+        "relation": "explains",
+        "inferred": true,
+        "evidence_ids": [],
+        "note": "Hypothesised cause location"
+      },
+      {
+        "source": "H2",
+        "target": "orders-api",
+        "relation": "explains",
+        "inferred": true,
+        "evidence_ids": [],
+        "note": "Hypothesised cause location"
+      },
+      {
+        "source": "H2",
+        "target": "orders-api",
+        "relation": "explains",
+        "inferred": true,
+        "evidence_ids": [],
+        "note": "Hypothesised cause location"
+      }
+    ],
+    "suspected_origin": "cache-service",
+    "affected_components": [
+      "cache-service",
+      "orders-api"
+    ],
+    "propagation_paths": [
+      [
+        "cache-service",
+        "orders-api"
+      ]
+    ]
+  },
+  "hypotheses": [
+    {
+      "hypothesis_id": "H4",
+      "mechanism_id": "resource_exhaustion",
+      "category": "gcp_service_degradation",
+      "component": "cache-service",
+      "statement": "At 'cache-service', a compute, memory or storage resource was exhausted.",
+      "supporting_ids": [
+        "EV-LOG-08515964",
+        "EV-LOG-2161B2CC",
+        "EV-LOG-5265F267",
+        "EV-LOG-C9DFC11D",
+        "EV-MET-71A84D9D"
+      ],
+      "contradicting_ids": [],
+      "evidence_gaps": [],
+      "score_breakdown": {
+        "relevance": 15.0,
+        "temporal_precedence": 20.0,
+        "dependency_consistency": 20.0,
+        "corroboration": 9.0,
+        "signal_coverage": 6.0,
+        "source_reliability": 3.9,
+        "contradiction_penalty": -0.0,
+        "missing_evidence_penalty": -0.0
+      },
+      "score": 73.8,
+      "confidence": "strongly_supported",
+      "rank": 1,
+      "status": "leading",
+      "challenger_notes": []
+    },
+    {
+      "hypothesis_id": "H3",
+      "mechanism_id": "network_connectivity",
+      "category": "network_connectivity",
+      "component": "orders-api",
+      "statement": "At 'orders-api', a network path to a dependency was interrupted.",
+      "supporting_ids": [
+        "EV-LOG-013BB594",
+        "EV-LOG-04720486",
+        "EV-LOG-04E6C27D",
+        "EV-LOG-04EFB3BD",
+        "EV-LOG-0C4EA819",
+        "EV-LOG-117785F6",
+        "EV-LOG-1A924F21",
+        "EV-LOG-203974BD",
+        "EV-LOG-21BEC275",
+        "EV-LOG-31B48948",
+        "EV-LOG-3233996D",
+        "EV-LOG-32991492",
+        "EV-LOG-35310145",
+        "EV-LOG-37088434",
+        "EV-LOG-383B265B",
+        "EV-LOG-38DD52B7",
+        "EV-LOG-399CF7BF",
+        "EV-LOG-3AF5E1F5",
+        "EV-LOG-3B749601",
+        "EV-LOG-485B7502",
+        "EV-LOG-48734B2E",
+        "EV-LOG-55ECEC52",
+        "EV-LOG-569A065C",
+        "EV-LOG-606DFD7B",
+        "EV-LOG-64A2ADDA",
+        "EV-LOG-6D361FCD",
+        "EV-LOG-6FE9FC4F",
+        "EV-LOG-73F9B765",
+        "EV-LOG-7BD41731",
+        "EV-LOG-7E734C0B",
+        "EV-LOG-808D5998",
+        "EV-LOG-83BBED69",
+        "EV-LOG-865D951A",
+        "EV-LOG-8C892853",
+        "EV-LOG-8DF34A96",
+        "EV-LOG-9105608D",
+        "EV-LOG-94469486",
+        "EV-LOG-945D6FCC",
+        "EV-LOG-9833ADB9",
+        "EV-LOG-99B3F403",
+        "EV-LOG-A222C95D",
+        "EV-LOG-A566FFEA",
+        "EV-LOG-A5C7660F",
+        "EV-LOG-A7940C1A",
+        "EV-LOG-A8396CC4",
+        "EV-LOG-B79C0E1B",
+        "EV-LOG-BF80EC66",
+        "EV-LOG-C039C04F",
+        "EV-LOG-C491F8BB",
+        "EV-LOG-C4B65CDD",
+        "EV-LOG-C4D36BB4",
+        "EV-LOG-C7680C67",
+        "EV-LOG-C8CBEADD",
+        "EV-LOG-C98ED8D5",
+        "EV-LOG-CCF2E3D0",
+        "EV-LOG-CD21F428",
+        "EV-LOG-CFDE7576",
+        "EV-LOG-D579B8D3",
+        "EV-LOG-DA1B5BCF",
+        "EV-LOG-DC5A078E",
+        "EV-LOG-DD87EDB8",
+        "EV-LOG-DF63B137",
+        "EV-LOG-E7868B68",
+        "EV-LOG-E9264B1D",
+        "EV-LOG-ECE47321",
+        "EV-LOG-EE90EB37",
+        "EV-LOG-EF8C6231",
+        "EV-LOG-F137547F",
+        "EV-LOG-F40C74CD",
+        "EV-LOG-F9692E5A",
+        "EV-LOG-FA134A64",
+        "EV-LOG-FD624B18",
+        "EV-LOG-FF2B9152",
+        "EV-LOG-FF5A27B7",
+        "EV-MET-C44D9710"
+      ],
+      "contradicting_ids": [
+        "EV-LOG-94EB2D81",
+        "EV-LOG-F47F3270"
+      ],
+      "evidence_gaps": [
+        "Missing: a network/firewall/routing change record near onset."
+      ],
+      "score_breakdown": {
+        "relevance": 15.0,
+        "temporal_precedence": 20.0,
+        "dependency_consistency": 15.0,
+        "corroboration": 9.0,
+        "signal_coverage": 10.0,
+        "source_reliability": 3.8,
+        "contradiction_penalty": -10.6,
+        "missing_evidence_penalty": -3.0
+      },
+      "score": 59.2,
+      "confidence": "possible",
+      "rank": 2,
+      "status": "alternative",
+      "challenger_notes": [
+        "[validator] healthy signal from orders-db: health check ok",
+        "[validator] healthy signal from orders-api: health check ok"
+      ]
+    },
+    {
+      "hypothesis_id": "H1",
+      "mechanism_id": "bad_deployment",
+      "category": "application_defect",
+      "component": "orders-api",
+      "statement": "At 'orders-api', a recent deployment introduced a defect.",
+      "supporting_ids": [
+        "EV-DEP-E446D194",
+        "EV-LOG-013BB594",
+        "EV-LOG-04720486",
+        "EV-LOG-04E6C27D",
+        "EV-LOG-04EFB3BD",
+        "EV-LOG-0C4EA819",
+        "EV-LOG-117785F6",
+        "EV-LOG-1A924F21",
+        "EV-LOG-203974BD",
+        "EV-LOG-21BEC275",
+        "EV-LOG-31B48948",
+        "EV-LOG-3233996D",
+        "EV-LOG-32991492",
+        "EV-LOG-35310145",
+        "EV-LOG-37088434",
+        "EV-LOG-383B265B",
+        "EV-LOG-38DD52B7",
+        "EV-LOG-399CF7BF",
+        "EV-LOG-3AF5E1F5",
+        "EV-LOG-3B749601",
+        "EV-LOG-485B7502",
+        "EV-LOG-48734B2E",
+        "EV-LOG-55ECEC52",
+        "EV-LOG-569A065C",
+        "EV-LOG-606DFD7B",
+        "EV-LOG-64A2ADDA",
+        "EV-LOG-6D361FCD",
+        "EV-LOG-6FE9FC4F",
+        "EV-LOG-73F9B765",
+        "EV-LOG-7BD41731",
+        "EV-LOG-7E734C0B",
+        "EV-LOG-808D5998",
+        "EV-LOG-83BBED69",
+        "EV-LOG-865D951A",
+        "EV-LOG-8C892853",
+        "EV-LOG-8DF34A96",
+        "EV-LOG-9105608D",
+        "EV-LOG-94469486",
+        "EV-LOG-945D6FCC",
+        "EV-LOG-9833ADB9",
+        "EV-LOG-99B3F403",
+        "EV-LOG-A222C95D",
+        "EV-LOG-A566FFEA",
+        "EV-LOG-A5C7660F",
+        "EV-LOG-A7940C1A",
+        "EV-LOG-A8396CC4",
+        "EV-LOG-B79C0E1B",
+        "EV-LOG-BF80EC66",
+        "EV-LOG-C039C04F",
+        "EV-LOG-C491F8BB",
+        "EV-LOG-C4B65CDD",
+        "EV-LOG-C4D36BB4",
+        "EV-LOG-C7680C67",
+        "EV-LOG-C8CBEADD",
+        "EV-LOG-C98ED8D5",
+        "EV-LOG-CCF2E3D0",
+        "EV-LOG-CD21F428",
+        "EV-LOG-CFDE7576",
+        "EV-LOG-D579B8D3",
+        "EV-LOG-DA1B5BCF",
+        "EV-LOG-DC5A078E",
+        "EV-LOG-DD87EDB8",
+        "EV-LOG-DF63B137",
+        "EV-LOG-E7868B68",
+        "EV-LOG-E9264B1D",
+        "EV-LOG-ECE47321",
+        "EV-LOG-EE90EB37",
+        "EV-LOG-EF8C6231",
+        "EV-LOG-F137547F",
+        "EV-LOG-F40C74CD",
+        "EV-LOG-F9692E5A",
+        "EV-LOG-FA134A64",
+        "EV-LOG-FD624B18",
+        "EV-LOG-FF2B9152",
+        "EV-LOG-FF5A27B7",
+        "EV-MET-C44D9710",
+        "EV-REP-E0BD6762"
+      ],
+      "contradicting_ids": [],
+      "evidence_gaps": [],
+      "score_breakdown": {
+        "relevance": 12.5,
+        "temporal_precedence": 20.0,
+        "dependency_consistency": 15.0,
+        "corroboration": 15.0,
+        "signal_coverage": 10.0,
+        "source_reliability": 3.8,
+        "contradiction_penalty": -0.0,
+        "missing_evidence_penalty": -0.0,
+        "challenger_penalty": -35.0
+      },
+      "score": 41.3,
+      "confidence": "possible",
+      "rank": 3,
+      "status": "rejected",
+      "challenger_notes": [
+        "[challenger:origin_consistency] The earliest symptoms appear on 'cache-service', which 'orders-api' depends on; 'orders-api' may be a victim rather than the origin.",
+        "[challenger:scope_mismatch] Symptoms on ['cache-service'] cannot be explained by a failure at 'orders-api'.",
+        "[challenger:rival_explains_onset] H4 (resource_exhaustion at 'cache-service') accounts for the earliest symptom, which H1 does not cite."
+      ]
+    },
+    {
+      "hypothesis_id": "H2",
+      "mechanism_id": "external_dependency_outage",
+      "category": "api_dependency_failure",
+      "component": "orders-api",
+      "statement": "At 'orders-api', an upstream or external dependency became unavailable.",
+      "supporting_ids": [
+        "EV-MET-C44D9710"
+      ],
+      "contradicting_ids": [],
+      "evidence_gaps": [
+        "Missing: a status report or errors from the dependency itself."
+      ],
+      "score_breakdown": {
+        "relevance": 5.0,
+        "temporal_precedence": 20.0,
+        "dependency_consistency": 15.0,
+        "corroboration": 4.0,
+        "signal_coverage": 10.0,
+        "source_reliability": 4.2,
+        "contradiction_penalty": -0.0,
+        "missing_evidence_penalty": -3.0
+      },
+      "score": 30.0,
+      "confidence": "weak",
+      "rank": 4,
+      "status": "candidate",
+      "challenger_notes": [
+        "[validator] score capped at 30.0: only one supporting record"
+      ]
+    }
+  ],
+  "challenge": {
+    "leading_before": "H1",
+    "leading_after": "H4",
+    "leading_rejected": true,
+    "findings": [
+      {
+        "finding_id": "H1-C1",
+        "hypothesis_id": "H1",
+        "check": "origin_consistency",
+        "description": "The earliest symptoms appear on 'cache-service', which 'orders-api' depends on; 'orders-api' may be a victim rather than the origin.",
+        "evidence_ids": [
+          "EV-MET-71A84D9D"
+        ],
+        "penalty": 15.0
+      },
+      {
+        "finding_id": "H1-C2",
+        "hypothesis_id": "H1",
+        "check": "scope_mismatch",
+        "description": "Symptoms on ['cache-service'] cannot be explained by a failure at 'orders-api'.",
+        "evidence_ids": [
+          "EV-MET-71A84D9D"
+        ],
+        "penalty": 10.0
+      },
+      {
+        "finding_id": "H1-C3",
+        "hypothesis_id": "H1",
+        "check": "rival_explains_onset",
+        "description": "H4 (resource_exhaustion at 'cache-service') accounts for the earliest symptom, which H1 does not cite.",
+        "evidence_ids": [
+          "EV-MET-71A84D9D"
+        ],
+        "penalty": 10.0
+      }
+    ],
+    "missing_evidence": [],
+    "alternatives": [
+      "H3: network_connectivity at 'orders-api' (score 59.2)",
+      "H1: bad_deployment at 'orders-api' (score 41.3)",
+      "H2: external_dependency_outage at 'orders-api' (score 30.0)"
+    ],
+    "narrative": "Leading hypothesis H1 was REJECTED by the challenger; H4 now leads."
+  },
+  "report": {
+    "outcome": "DIAGNOSIS",
+    "incident_class": "gcp_service_degradation",
+    "headline": "Strongly supported root cause: a compute, memory or storage resource was exhausted at 'cache-service'.",
+    "top_hypothesis_id": "H4",
+    "confidence": "strongly_supported",
+    "causal_explanation": "Ranked most defensible: a compute, memory or storage resource was exhausted at 'cache-service'. Failure would propagate cache-service -> orders-api (graph path; edges marked inferred where not directly declared). Observed earliest symptomatic component: 'cache-service'. Supporting evidence: EV-LOG-08515964, EV-LOG-2161B2CC, EV-LOG-5265F267, EV-LOG-C9DFC11D, EV-MET-71A84D9D. This is a correlation-based explanation, not proof of causation.",
+    "confirmed_facts": [
+      {
+        "text": "2026-03-27T14:03:00Z cache-service: cache-service memory_util moved up from baseline median 55.249 to 104.313 starting 2026-03-27T14:03:00Z; still abnormal at end of data.",
+        "evidence_ids": [
+          "EV-MET-71A84D9D"
+        ]
+      },
+      {
+        "text": "2026-03-27T14:03:10Z cache-service: OOM command not allowed when used memory > 'maxmemory'; evicted_keys spiking",
+        "evidence_ids": [
+          "EV-LOG-08515964"
+        ]
+      },
+      {
+        "text": "2026-03-27T14:03:30Z cache-service: OOM command not allowed when used memory > 'maxmemory'",
+        "evidence_ids": [
+          "EV-LOG-C9DFC11D"
+        ]
+      },
+      {
+        "text": "2026-03-27T14:04:30Z cache-service: OOM command not allowed when used memory > 'maxmemory'",
+        "evidence_ids": [
+          "EV-LOG-2161B2CC"
+        ]
+      },
+      {
+        "text": "2026-03-27T14:05:32Z cache-service: OOM command not allowed when used memory > 'maxmemory'",
+        "evidence_ids": [
+          "EV-LOG-5265F267"
+        ]
+      }
+    ],
+    "strongly_supported": [
+      {
+        "text": "H4: At 'cache-service', a compute, memory or storage resource was exhausted.",
+        "evidence_ids": [
+          "EV-LOG-08515964",
+          "EV-LOG-2161B2CC",
+          "EV-LOG-5265F267",
+          "EV-LOG-C9DFC11D",
+          "EV-MET-71A84D9D"
+        ]
+      }
+    ],
+    "possible": [
+      {
+        "text": "H3: At 'orders-api', a network path to a dependency was interrupted. (ranking score 59.2)",
+        "evidence_ids": [
+          "EV-LOG-013BB594",
+          "EV-LOG-04720486",
+          "EV-LOG-04E6C27D",
+          "EV-LOG-04EFB3BD",
+          "EV-LOG-0C4EA819",
+          "EV-LOG-117785F6"
+        ]
+      },
+      {
+        "text": "H1: At 'orders-api', a recent deployment introduced a defect. (ranking score 41.3)",
+        "evidence_ids": [
+          "EV-DEP-E446D194",
+          "EV-LOG-013BB594",
+          "EV-LOG-04720486",
+          "EV-LOG-04E6C27D",
+          "EV-LOG-04EFB3BD",
+          "EV-LOG-0C4EA819"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Source 'config' returned status unavailable: no data file provided for this source",
+      "Source 'ticket' returned status unavailable: no data file provided for this source",
+      "3 evidence record(s) had no usable timestamp and were excluded from the timeline.",
+      "The initial leader H1 was overturned by the challenger; review its findings.",
+      "The causal mechanism is inferred from timing, dependencies and logs; it was not reproduced or directly observed."
+    ],
+    "evidence_gaps": [],
+    "score_note": "Scores are transparent ranking scores, NOT calibrated probabilities."
+  },
+  "remediation": [
+    {
+      "passport_id": "RP-1",
+      "action": "Investigate saturation on cache-service (disk, memory or CPU); consider freeing space, adjusting retention or resizing after review.",
+      "addresses_hypothesis": "H4",
+      "root_cause": "At 'cache-service', a compute, memory or storage resource was exhausted.",
+      "rationale": "Addresses H4 (rank 1, ranking score 73.8, confidence strongly_supported).",
+      "supporting_evidence_ids": [
+        "EV-LOG-08515964",
+        "EV-LOG-2161B2CC",
+        "EV-LOG-5265F267",
+        "EV-LOG-C9DFC11D",
+        "EV-MET-71A84D9D"
+      ],
+      "expected_impact": "Restores headroom so writes/processing resume.",
+      "potential_side_effects": [
+        "Deleting data or reducing retention loses history",
+        "Resizing may add cost"
+      ],
+      "risk_level": "medium",
+      "required_permissions": [
+        "Compute/storage admin rights (exercised by a human)"
+      ],
+      "preconditions": [
+        "Data to be removed is confirmed expendable",
+        "A backup exists if data will be deleted"
+      ],
+      "validation_steps": [
+        "Confirm utilisation drops below alert thresholds",
+        "Confirm failed writes recover"
+      ],
+      "rollback_plan": [
+        "Restore previous retention/size settings"
+      ],
+      "approval_required": true,
+      "approval_status": "pending",
+      "advisory_only": true
+    },
+    {
+      "passport_id": "RP-2",
+      "action": "Review the recent network/firewall/routing change relevant to orders-api; verify the intended path is allowed and consider restoring the previous rule. (Secondary: only if the leading hypothesis is disproved.)",
+      "addresses_hypothesis": "H3",
+      "root_cause": "At 'orders-api', a network path to a dependency was interrupted.",
+      "rationale": "Addresses H3 (rank 2, ranking score 59.2, confidence possible).",
+      "supporting_evidence_ids": [
+        "EV-LOG-013BB594",
+        "EV-LOG-04720486",
+        "EV-LOG-04E6C27D",
+        "EV-LOG-04EFB3BD",
+        "EV-LOG-0C4EA819",
+        "EV-LOG-117785F6",
+        "EV-LOG-1A924F21",
+        "EV-LOG-203974BD",
+        "EV-LOG-21BEC275",
+        "EV-LOG-31B48948",
+        "EV-LOG-3233996D",
+        "EV-LOG-32991492",
+        "EV-LOG-35310145",
+        "EV-LOG-37088434",
+        "EV-LOG-383B265B",
+        "EV-LOG-38DD52B7",
+        "EV-LOG-399CF7BF",
+        "EV-LOG-3AF5E1F5",
+        "EV-LOG-3B749601",
+        "EV-LOG-485B7502",
+        "EV-LOG-48734B2E",
+        "EV-LOG-55ECEC52",
+        "EV-LOG-569A065C",
+        "EV-LOG-606DFD7B",
+        "EV-LOG-64A2ADDA",
+        "EV-LOG-6D361FCD",
+        "EV-LOG-6FE9FC4F",
+        "EV-LOG-73F9B765",
+        "EV-LOG-7BD41731",
+        "EV-LOG-7E734C0B",
+        "EV-LOG-808D5998",
+        "EV-LOG-83BBED69",
+        "EV-LOG-865D951A",
+        "EV-LOG-8C892853",
+        "EV-LOG-8DF34A96",
+        "EV-LOG-9105608D",
+        "EV-LOG-94469486",
+        "EV-LOG-945D6FCC",
+        "EV-LOG-9833ADB9",
+        "EV-LOG-99B3F403",
+        "EV-LOG-A222C95D",
+        "EV-LOG-A566FFEA",
+        "EV-LOG-A5C7660F",
+        "EV-LOG-A7940C1A",
+        "EV-LOG-A8396CC4",
+        "EV-LOG-B79C0E1B",
+        "EV-LOG-BF80EC66",
+        "EV-LOG-C039C04F",
+        "EV-LOG-C491F8BB",
+        "EV-LOG-C4B65CDD",
+        "EV-LOG-C4D36BB4",
+        "EV-LOG-C7680C67",
+        "EV-LOG-C8CBEADD",
+        "EV-LOG-C98ED8D5",
+        "EV-LOG-CCF2E3D0",
+        "EV-LOG-CD21F428",
+        "EV-LOG-CFDE7576",
+        "EV-LOG-D579B8D3",
+        "EV-LOG-DA1B5BCF",
+        "EV-LOG-DC5A078E",
+        "EV-LOG-DD87EDB8",
+        "EV-LOG-DF63B137",
+        "EV-LOG-E7868B68",
+        "EV-LOG-E9264B1D",
+        "EV-LOG-ECE47321",
+        "EV-LOG-EE90EB37",
+        "EV-LOG-EF8C6231",
+        "EV-LOG-F137547F",
+        "EV-LOG-F40C74CD",
+        "EV-LOG-F9692E5A",
+        "EV-LOG-FA134A64",
+        "EV-LOG-FD624B18",
+        "EV-LOG-FF2B9152",
+        "EV-LOG-FF5A27B7",
+        "EV-MET-C44D9710"
+      ],
+      "expected_impact": "Restores connectivity to the dependency.",
+      "potential_side_effects": [
+        "Re-opening a rule can widen network exposure",
+        "Rule changes can affect other workloads"
+      ],
+      "risk_level": "high",
+      "required_permissions": [
+        "Network admin rights (exercised by a human, not NEXUS AI)"
+      ],
+      "preconditions": [
+        "Network owner reviews the rule and its original purpose"
+      ],
+      "validation_steps": [
+        "Use connectivity tests to verify the path",
+        "Confirm timeouts stop"
+      ],
+      "rollback_plan": [
+        "Revert to the rule set captured before the change"
+      ],
+      "approval_required": true,
+      "approval_status": "pending",
+      "advisory_only": true
+    }
+  ],
+  "approval_package": {
+    "investigation_id": "INV-BFBF93FDFF",
+    "diagnosis_summary": "Strongly supported root cause: a compute, memory or storage resource was exhausted at 'cache-service'. Ranked most defensible: a compute, memory or storage resource was exhausted at 'cache-service'. Failure would propagate cache-service -> orders-api (graph path; edges marked inferred where not directly declared). Observed earliest symptomatic component: 'cache-service'. Supporting evidence: EV-LOG-08515964, EV-LOG-2161B2CC, EV-LOG-5265F267, EV-LOG-C9DFC11D, EV-MET-71A84D9D. This is a correlation-based explanation, not proof of causation.",
+    "outcome": "DIAGNOSIS",
+    "evidence_references": [
+      "EV-DEP-E446D194",
+      "EV-LOG-013BB594",
+      "EV-LOG-04720486",
+      "EV-LOG-04E6C27D",
+      "EV-LOG-04EFB3BD",
+      "EV-LOG-08515964",
+      "EV-LOG-0C4EA819",
+      "EV-LOG-117785F6",
+      "EV-LOG-1A924F21",
+      "EV-LOG-203974BD",
+      "EV-LOG-2161B2CC",
+      "EV-LOG-21BEC275",
+      "EV-LOG-31B48948",
+      "EV-LOG-3233996D",
+      "EV-LOG-32991492",
+      "EV-LOG-35310145",
+      "EV-LOG-37088434",
+      "EV-LOG-383B265B",
+      "EV-LOG-38DD52B7",
+      "EV-LOG-399CF7BF",
+      "EV-LOG-3AF5E1F5",
+      "EV-LOG-3B749601",
+      "EV-LOG-485B7502",
+      "EV-LOG-48734B2E",
+      "EV-LOG-5265F267",
+      "EV-LOG-55ECEC52",
+      "EV-LOG-569A065C",
+      "EV-LOG-606DFD7B",
+      "EV-LOG-64A2ADDA",
+      "EV-LOG-6D361FCD",
+      "EV-LOG-6FE9FC4F",
+      "EV-LOG-73F9B765",
+      "EV-LOG-7BD41731",
+      "EV-LOG-7E734C0B",
+      "EV-LOG-808D5998",
+      "EV-LOG-83BBED69",
+      "EV-LOG-865D951A",
+      "EV-LOG-8C892853",
+      "EV-LOG-8DF34A96",
+      "EV-LOG-9105608D",
+      "EV-LOG-94469486",
+      "EV-LOG-945D6FCC",
+      "EV-LOG-9833ADB9",
+      "EV-LOG-99B3F403",
+      "EV-LOG-A222C95D",
+      "EV-LOG-A566FFEA",
+      "EV-LOG-A5C7660F",
+      "EV-LOG-A7940C1A",
+      "EV-LOG-A8396CC4",
+      "EV-LOG-B79C0E1B",
+      "EV-LOG-BF80EC66",
+      "EV-LOG-C039C04F",
+      "EV-LOG-C491F8BB",
+      "EV-LOG-C4B65CDD",
+      "EV-LOG-C4D36BB4",
+      "EV-LOG-C7680C67",
+      "EV-LOG-C8CBEADD",
+      "EV-LOG-C98ED8D5",
+      "EV-LOG-C9DFC11D",
+      "EV-LOG-CCF2E3D0",
+      "EV-LOG-CD21F428",
+      "EV-LOG-CFDE7576",
+      "EV-LOG-D579B8D3",
+      "EV-LOG-DA1B5BCF",
+      "EV-LOG-DC5A078E",
+      "EV-LOG-DD87EDB8",
+      "EV-LOG-DF63B137",
+      "EV-LOG-E7868B68",
+      "EV-LOG-E9264B1D",
+      "EV-LOG-ECE47321",
+      "EV-LOG-EE90EB37",
+      "EV-LOG-EF8C6231",
+      "EV-LOG-F137547F",
+      "EV-LOG-F40C74CD",
+      "EV-LOG-F9692E5A",
+      "EV-LOG-FA134A64",
+      "EV-LOG-FD624B18",
+      "EV-LOG-FF2B9152",
+      "EV-LOG-FF5A27B7",
+      "EV-MET-71A84D9D",
+      "EV-MET-C44D9710"
+    ],
+    "remediation": [
+      {
+        "passport_id": "RP-1",
+        "action": "Investigate saturation on cache-service (disk, memory or CPU); consider freeing space, adjusting retention or resizing after review.",
+        "addresses_hypothesis": "H4",
+        "root_cause": "At 'cache-service', a compute, memory or storage resource was exhausted.",
+        "rationale": "Addresses H4 (rank 1, ranking score 73.8, confidence strongly_supported).",
+        "supporting_evidence_ids": [
+          "EV-LOG-08515964",
+          "EV-LOG-2161B2CC",
+          "EV-LOG-5265F267",
+          "EV-LOG-C9DFC11D",
+          "EV-MET-71A84D9D"
+        ],
+        "expected_impact": "Restores headroom so writes/processing resume.",
+        "potential_side_effects": [
+          "Deleting data or reducing retention loses history",
+          "Resizing may add cost"
+        ],
+        "risk_level": "medium",
+        "required_permissions": [
+          "Compute/storage admin rights (exercised by a human)"
+        ],
+        "preconditions": [
+          "Data to be removed is confirmed expendable",
+          "A backup exists if data will be deleted"
+        ],
+        "validation_steps": [
+          "Confirm utilisation drops below alert thresholds",
+          "Confirm failed writes recover"
+        ],
+        "rollback_plan": [
+          "Restore previous retention/size settings"
+        ],
+        "approval_required": true,
+        "approval_status": "pending",
+        "advisory_only": true
+      },
+      {
+        "passport_id": "RP-2",
+        "action": "Review the recent network/firewall/routing change relevant to orders-api; verify the intended path is allowed and consider restoring the previous rule. (Secondary: only if the leading hypothesis is disproved.)",
+        "addresses_hypothesis": "H3",
+        "root_cause": "At 'orders-api', a network path to a dependency was interrupted.",
+        "rationale": "Addresses H3 (rank 2, ranking score 59.2, confidence possible).",
+        "supporting_evidence_ids": [
+          "EV-LOG-013BB594",
+          "EV-LOG-04720486",
+          "EV-LOG-04E6C27D",
+          "EV-LOG-04EFB3BD",
+          "EV-LOG-0C4EA819",
+          "EV-LOG-117785F6",
+          "EV-LOG-1A924F21",
+          "EV-LOG-203974BD",
+          "EV-LOG-21BEC275",
+          "EV-LOG-31B48948",
+          "EV-LOG-3233996D",
+          "EV-LOG-32991492",
+          "EV-LOG-35310145",
+          "EV-LOG-37088434",
+          "EV-LOG-383B265B",
+          "EV-LOG-38DD52B7",
+          "EV-LOG-399CF7BF",
+          "EV-LOG-3AF5E1F5",
+          "EV-LOG-3B749601",
+          "EV-LOG-485B7502",
+          "EV-LOG-48734B2E",
+          "EV-LOG-55ECEC52",
+          "EV-LOG-569A065C",
+          "EV-LOG-606DFD7B",
+          "EV-LOG-64A2ADDA",
+          "EV-LOG-6D361FCD",
+          "EV-LOG-6FE9FC4F",
+          "EV-LOG-73F9B765",
+          "EV-LOG-7BD41731",
+          "EV-LOG-7E734C0B",
+          "EV-LOG-808D5998",
+          "EV-LOG-83BBED69",
+          "EV-LOG-865D951A",
+          "EV-LOG-8C892853",
+          "EV-LOG-8DF34A96",
+          "EV-LOG-9105608D",
+          "EV-LOG-94469486",
+          "EV-LOG-945D6FCC",
+          "EV-LOG-9833ADB9",
+          "EV-LOG-99B3F403",
+          "EV-LOG-A222C95D",
+          "EV-LOG-A566FFEA",
+          "EV-LOG-A5C7660F",
+          "EV-LOG-A7940C1A",
+          "EV-LOG-A8396CC4",
+          "EV-LOG-B79C0E1B",
+          "EV-LOG-BF80EC66",
+          "EV-LOG-C039C04F",
+          "EV-LOG-C491F8BB",
+          "EV-LOG-C4B65CDD",
+          "EV-LOG-C4D36BB4",
+          "EV-LOG-C7680C67",
+          "EV-LOG-C8CBEADD",
+          "EV-LOG-C98ED8D5",
+          "EV-LOG-CCF2E3D0",
+          "EV-LOG-CD21F428",
+          "EV-LOG-CFDE7576",
+          "EV-LOG-D579B8D3",
+          "EV-LOG-DA1B5BCF",
+          "EV-LOG-DC5A078E",
+          "EV-LOG-DD87EDB8",
+          "EV-LOG-DF63B137",
+          "EV-LOG-E7868B68",
+          "EV-LOG-E9264B1D",
+          "EV-LOG-ECE47321",
+          "EV-LOG-EE90EB37",
+          "EV-LOG-EF8C6231",
+          "EV-LOG-F137547F",
+          "EV-LOG-F40C74CD",
+          "EV-LOG-F9692E5A",
+          "EV-LOG-FA134A64",
+          "EV-LOG-FD624B18",
+          "EV-LOG-FF2B9152",
+          "EV-LOG-FF5A27B7",
+          "EV-MET-C44D9710"
+        ],
+        "expected_impact": "Restores connectivity to the dependency.",
+        "potential_side_effects": [
+          "Re-opening a rule can widen network exposure",
+          "Rule changes can affect other workloads"
+        ],
+        "risk_level": "high",
+        "required_permissions": [
+          "Network admin rights (exercised by a human, not NEXUS AI)"
+        ],
+        "preconditions": [
+          "Network owner reviews the rule and its original purpose"
+        ],
+        "validation_steps": [
+          "Use connectivity tests to verify the path",
+          "Confirm timeouts stop"
+        ],
+        "rollback_plan": [
+          "Revert to the rule set captured before the change"
+        ],
+        "approval_required": true,
+        "approval_status": "pending",
+        "advisory_only": true
+      }
+    ],
+    "approval_status": "pending",
+    "advisory_only": true,
+    "notice": "ADVISORY ONLY. NEXUS AI cannot execute remediation. Approval changes a local record and nothing else."
+  },
+  "trace": [
+    {
+      "step_id": 1,
+      "timestamp": "2026-12-22T11:46:49.635889Z",
+      "stage": "signal_validation",
+      "tool": "SignalDetector",
+      "objective": "Validate the incoming abnormal signal",
+      "observation": "Signal 'orders-api 5xx rate 30% after release' on service 'orders-api' at 2026-03-27T14:12:00+00:00",
+      "evidence_ids": [],
+      "hypothesis_changes": [],
+      "decision": "Signal accepted",
+      "errors": []
+    },
+    {
+      "step_id": 2,
+      "timestamp": "2026-12-22T11:46:49.639256Z",
+      "stage": "classification",
+      "tool": "IncidentClassifier",
+      "objective": "Classify incident from the signal text",
+      "observation": "Highest weighted match: application_defect (2.0); runner-ups [].",
+      "evidence_ids": [],
+      "hypothesis_changes": [],
+      "decision": "Provisional class: application_defect",
+      "errors": []
+    },
+    {
+      "step_id": 3,
+      "timestamp": "2026-12-22T11:46:49.639885Z",
+      "stage": "planning",
+      "tool": "InvestigationPlanner",
+      "objective": "Plan evidence collection",
+      "observation": "4 plan items",
+      "evidence_ids": [],
+      "hypothesis_changes": [],
+      "decision": "Collect from every available source in parallel",
+      "errors": []
+    },
+    {
+      "step_id": 4,
+      "timestamp": "2026-12-22T11:46:49.641729Z",
+      "stage": "evidence_collection",
+      "tool": "query_cloud_resources",
+      "objective": "Query cloud_resource evidence via local-cloud-resource-adapter",
+      "observation": "status=ok; 3 record(s). ",
+      "evidence_ids": [
+        "EV-RES-1163778F",
+        "EV-RES-9495D26C",
+        "EV-RES-1AE41621"
+      ],
+      "hypothesis_changes": [],
+      "decision": "",
+      "errors": []
+    },
+    {
+      "step_id": 5,
+      "timestamp": "2026-12-22T11:46:49.643043Z",
+      "stage": "evidence_collection",
+      "tool": "query_config",
+      "objective": "Query config evidence via local-config-adapter",
+      "observation": "status=unavailable; 0 record(s). no data file provided for this source",
+      "evidence_ids": [],
+      "hypothesis_changes": [],
+      "decision": "",
+      "errors": [
+        "no data file provided for this source"
+      ]
+    },
+    {
+      "step_id": 6,
+      "timestamp": "2026-12-22T11:46:49.642866Z",
+      "stage": "evidence_collection",
+      "tool": "query_deployments",
+      "objective": "Query deployment evidence via local-deployment-adapter",
+      "observation": "status=ok; 1 record(s). ",
+      "evidence_ids": [
+        "EV-DEP-E446D194"
+      ],
+      "hypothesis_changes": [],
+      "decision": "",
+      "errors": []
+    },
+    {
+      "step_id": 7,
+      "timestamp": "2026-12-22T11:46:49.648259Z",
+      "stage": "evidence_collection",
+      "tool": "query_logs",
+      "objective": "Query log evidence via local-log-adapter",
+      "observation": "status=ok; 86 record(s). ",
+      "evidence_ids": [
+        "EV-LOG-4BB65D98",
+        "EV-LOG-AA871B53",
+        "EV-LOG-D1CA0CFE",
+        "EV-LOG-94EB2D81",
+        "EV-LOG-5162D3CC",
+        "EV-LOG-3C69F9DD",
+        "EV-LOG-08515964",
+        "EV-LOG-C9DFC11D",
+        "EV-LOG-2161B2CC",
+        "EV-LOG-C491F8BB",
+        "EV-LOG-F47F3270",
+        "EV-LOG-485B7502",
+        "EV-LOG-5265F267",
+        "EV-LOG-99B3F403",
+        "EV-LOG-9833ADB9",
+        "EV-LOG-64A2ADDA",
+        "EV-LOG-32991492",
+        "EV-LOG-ECE47321",
+        "EV-LOG-399CF7BF",
+        "EV-LOG-3AF5E1F5",
+        "EV-LOG-FA134A64",
+        "EV-LOG-C98ED8D5",
+        "EV-LOG-013BB594",
+        "EV-LOG-383B265B",
+        "EV-LOG-DA1B5BCF"
+      ],
+      "hypothesis_changes": [],
+      "decision": "",
+      "errors": []
+    },
+    {
+      "step_id": 8,
+      "timestamp": "2026-12-22T11:46:49.651577Z",
+      "stage": "evidence_collection",
+      "tool": "query_metrics",
+      "objective": "Query metric evidence via local-metric-adapter",
+      "observation": "status=ok; 4 record(s). ",
+      "evidence_ids": [
+        "EV-MET-C44D9710",
+        "EV-MET-71A84D9D",
+        "EV-MET-A7468E07",
+        "EV-MET-C52027FD"
+      ],
+      "hypothesis_changes": [],
+      "decision": "",
+      "errors": []
+    },
+    {
+      "step_id": 9,
+      "timestamp": "2026-12-22T11:46:49.648697Z",
+      "stage": "evidence_collection",
+      "tool": "query_repository",
+      "objective": "Query repository evidence via local-repository-adapter",
+      "observation": "status=ok; 1 record(s). ",
+      "evidence_ids": [
+        "EV-REP-E0BD6762"
+      ],
+      "hypothesis_changes": [],
+      "decision": "",
+      "errors": []
+    },
+    {
+      "step_id": 10,
+      "timestamp": "2026-12-22T11:46:49.652240Z",
+      "stage": "evidence_collection",
+      "tool": "query_tickets",
+      "objective": "Query ticket evidence via local-ticket-adapter",
+      "observation": "status=unavailable; 0 record(s). no data file provided for this source",
+      "evidence_ids": [],
+      "hypothesis_changes": [],
+      "decision": "",
+      "errors": [
+        "no data file provided for this source"
+      ]
+    },
+    {
+      "step_id": 11,
+      "timestamp": "2026-12-22T11:46:49.654096Z",
+      "stage": "evidence_merge",
+      "tool": "EvidenceCollector",
+      "objective": "Merge and de-duplicate evidence; reclassify with evidence",
+      "observation": "95 unique evidence record(s); 0 cross-source duplicate(s); 0 secret/PII redaction(s); 0 record(s) quarantined for prompt-injection-like text. Class: application_defect",
+      "evidence_ids": [],
+      "hypothesis_changes": [],
+      "decision": "Final class: application_defect",
+      "errors": []
+    },
+    {
+      "step_id": 12,
+      "timestamp": "2026-12-22T11:46:49.655043Z",
+      "stage": "timeline",
+      "tool": "reconstruct_timeline",
+      "objective": "Order events, collapse repeats, label phases",
+      "observation": "8 timeline event(s); 3 undated record(s) excluded",
+      "evidence_ids": [
+        "EV-REP-E0BD6762",
+        "EV-DEP-E446D194",
+        "EV-MET-71A84D9D",
+        "EV-LOG-08515964",
+        "EV-LOG-C9DFC11D",
+        "EV-LOG-C491F8BB",
+        "EV-MET-C44D9710",
+        "EV-LOG-485B7502"
+      ],
+      "hypothesis_changes": [],
+      "decision": "",
+      "errors": [
+        "undated evidence: EV-RES-1163778F",
+        "undated evidence: EV-RES-9495D26C",
+        "undated evidence: EV-RES-1AE41621"
+      ]
+    },
+    {
+      "step_id": 13,
+      "timestamp": "2026-12-22T11:46:49.658442Z",
+      "stage": "causal_graph",
+      "tool": "build_graph",
+      "objective": "Build the causal evidence graph from evidence",
+      "observation": "17 nodes, 20 edges; suspected origin: cache-service",
+      "evidence_ids": [],
+      "hypothesis_changes": [],
+      "decision": "Edges without a direct declaration are labelled inferred",
+      "errors": []
+    },
+    {
+      "step_id": 14,
+      "timestamp": "2026-12-22T11:46:49.672759Z",
+      "stage": "hypothesis_generation",
+      "tool": "generate_hypotheses",
+      "objective": "Derive competing hypotheses from evidence-matched failure mechanisms",
+      "observation": "4 hypothesis(es): H1=bad_deployment@orders-api; H2=external_dependency_outage@orders-api; H3=network_connectivity@orders-api; H4=resource_exhaustion@cache-service",
+      "evidence_ids": [],
+      "hypothesis_changes": [
+        "created H1",
+        "created H2",
+        "created H3",
+        "created H4"
+      ],
+      "decision": "Proceed to scoring",
+      "errors": []
+    },
+    {
+      "step_id": 15,
+      "timestamp": "2026-12-22T11:46:49.677662Z",
+      "stage": "evidence_validation",
+      "tool": "score_hypotheses",
+      "objective": "Score support, contradictions and gaps with transparent rules",
+      "observation": "#1 H1 score=76.3 contra=0 gaps=0; #2 H4 score=73.8 contra=0 gaps=0; #3 H3 score=59.2 contra=2 gaps=1; #4 H2 score=30.0 contra=0 gaps=1",
+      "evidence_ids": [],
+      "hypothesis_changes": [
+        "H1 ranked 1",
+        "H4 ranked 2",
+        "H3 ranked 3",
+        "H2 ranked 4"
+      ],
+      "decision": "Provisional leader: H1",
+      "errors": []
+    },
+    {
+      "step_id": 16,
+      "timestamp": "2026-12-22T11:46:49.685790Z",
+      "stage": "challenger",
+      "tool": "challenge_hypothesis",
+      "objective": "Independently try to disprove the leading hypothesis",
+      "observation": "3 finding(s). Leading hypothesis H1 was REJECTED by the challenger; H4 now leads.",
+      "evidence_ids": [
+        "EV-MET-71A84D9D"
+      ],
+      "hypothesis_changes": [
+        "leader H1 -> H4"
+      ],
+      "decision": "Leader REJECTED and ranking revised",
+      "errors": []
+    },
+    {
+      "step_id": 17,
+      "timestamp": "2026-12-22T11:46:49.687058Z",
+      "stage": "root_cause",
+      "tool": "rank_root_cause",
+      "objective": "Decide outcome from ranking, evidence sufficiency and ambiguity",
+      "observation": "Strongly supported root cause: a compute, memory or storage resource was exhausted at 'cache-service'.",
+      "evidence_ids": [
+        "EV-LOG-08515964",
+        "EV-LOG-2161B2CC",
+        "EV-LOG-5265F267",
+        "EV-LOG-C9DFC11D",
+        "EV-MET-71A84D9D"
+      ],
+      "hypothesis_changes": [],
+      "decision": "Outcome DIAGNOSIS; confidence strongly_supported",
+      "errors": []
+    },
+    {
+      "step_id": 18,
+      "timestamp": "2026-12-22T11:46:49.687501Z",
+      "stage": "remediation",
+      "tool": "advise_remediation",
+      "objective": "Draft advisory-only remediation passports",
+      "observation": "2 passport(s); all pending human approval; none executable",
+      "evidence_ids": [],
+      "hypothesis_changes": [],
+      "decision": "Recommendations only",
+      "errors": []
+    },
+    {
+      "step_id": 19,
+      "timestamp": "2026-12-22T11:46:49.687763Z",
+      "stage": "approval_package",
+      "tool": "package_approval",
+      "objective": "Assemble human approval package",
+      "observation": "81 evidence reference(s)",
+      "evidence_ids": [],
+      "hypothesis_changes": [],
+      "decision": "Awaiting human approval (advisory only)",
+      "errors": []
+    }
+  ],
+  "metadata": {
+    "llm_provider": "mock",
+    "llm_model": "mock-deterministic-v1",
+    "llm_is_mock": true,
+    "llm_calls": 2,
+    "llm_fallbacks": 0,
+    "tool_calls": 19,
+    "data_origins": [
+      "local_simulated"
+    ],
+    "engine": "langgraph",
+    "notes": []
+  },
+  "errors": [],
+  "audit_history": [
+    {
+      "timestamp": "2026-12-22T11:46:49.691113Z",
+      "investigation_id": "INV-BFBF93FDFF",
+      "actor": "system",
+      "action": "investigation_completed",
+      "detail": "status=completed"
+    }
+  ],
+  "advisory_only": true,
+  "evidence_ids": [
+    "EV-LOG-4BB65D98",
+    "EV-LOG-AA871B53",
+    "EV-LOG-D1CA0CFE",
+    "EV-LOG-94EB2D81",
+    "EV-LOG-5162D3CC",
+    "EV-REP-E0BD6762",
+    "EV-LOG-3C69F9DD",
+    "EV-DEP-E446D194",
+    "EV-MET-71A84D9D",
+    "EV-LOG-08515964",
+    "EV-LOG-C9DFC11D",
+    "EV-LOG-2161B2CC",
+    "EV-LOG-C491F8BB",
+    "EV-LOG-F47F3270",
+    "EV-MET-C44D9710",
+    "EV-LOG-485B7502",
+    "EV-LOG-5265F267",
+    "EV-LOG-99B3F403",
+    "EV-LOG-9833ADB9",
+    "EV-LOG-64A2ADDA",
+    "EV-LOG-32991492",
+    "EV-LOG-ECE47321",
+    "EV-LOG-399CF7BF",
+    "EV-LOG-3AF5E1F5",
+    "EV-LOG-FA134A64",
+    "EV-LOG-C98ED8D5",
+    "EV-LOG-013BB594",
+    "EV-LOG-383B265B",
+    "EV-LOG-DA1B5BCF",
+    "EV-LOG-7E734C0B",
+    "EV-LOG-CFDE7576",
+    "EV-LOG-F40C74CD",
+    "EV-LOG-117785F6",
+    "EV-LOG-C7680C67",
+    "EV-LOG-606DFD7B",
+    "EV-LOG-F9692E5A",
+    "EV-LOG-3233996D",
+    "EV-LOG-A5C7660F",
+    "EV-LOG-6FE9FC4F",
+    "EV-LOG-FF5A27B7",
+    "EV-LOG-A222C95D",
+    "EV-LOG-0C4EA819",
+    "EV-LOG-945D6FCC",
+    "EV-LOG-EE90EB37",
+    "EV-LOG-203974BD",
+    "EV-LOG-21BEC275",
+    "EV-LOG-FD624B18",
+    "EV-LOG-D579B8D3",
+    "EV-LOG-7BD41731",
+    "EV-LOG-EF8C6231",
+    "EV-LOG-C039C04F",
+    "EV-LOG-DF63B137",
+    "EV-LOG-569A065C",
+    "EV-LOG-1A924F21",
+    "EV-LOG-48734B2E",
+    "EV-LOG-A566FFEA",
+    "EV-LOG-35310145",
+    "EV-LOG-DC5A078E",
+    "EV-LOG-A7940C1A",
+    "EV-LOG-04720486",
+    "EV-LOG-8DF34A96",
+    "EV-LOG-F137547F",
+    "EV-LOG-DD87EDB8",
+    "EV-LOG-8C892853",
+    "EV-LOG-C4D36BB4",
+    "EV-LOG-E7868B68",
+    "EV-LOG-6D361FCD",
+    "EV-LOG-3B749601",
+    "EV-LOG-37088434",
+    "EV-LOG-CCF2E3D0",
+    "EV-LOG-55ECEC52",
+    "EV-LOG-865D951A",
+    "EV-LOG-A8396CC4",
+    "EV-LOG-73F9B765",
+    "EV-LOG-9105608D",
+    "EV-LOG-E5482C49",
+    "EV-LOG-BF80EC66",
+    "EV-LOG-04EFB3BD",
+    "EV-LOG-FF2B9152",
+    "EV-LOG-C8CBEADD",
+    "EV-LOG-83BBED69",
+    "EV-LOG-C4B65CDD",
+    "EV-LOG-94469486",
+    "EV-LOG-E9264B1D",
+    "EV-LOG-808D5998",
+    "EV-LOG-CD21F428",
+    "EV-LOG-04E6C27D",
+    "EV-LOG-31B48948",
+    "EV-LOG-38DD52B7",
+    "EV-LOG-B79C0E1B",
+    "EV-MET-A7468E07",
+    "EV-MET-C52027FD",
+    "EV-RES-1163778F",
+    "EV-RES-1AE41621",
+    "EV-RES-9495D26C"
+  ]
+}

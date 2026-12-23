@@ -1,0 +1,46 @@
+[
+  {
+    "name": "orders-etl",
+    "kind": "pipeline",
+    "depends_on": [
+      "crm-export",
+      "bq-warehouse",
+      "gcs-landing-bucket"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "crm-export",
+    "kind": "job",
+    "depends_on": [
+      "crm-db"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "crm-db",
+    "kind": "cloud_sql",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "bq-warehouse",
+    "kind": "bigquery",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "gcs-landing-bucket",
+    "kind": "gcs",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "dashboard-api",
+    "kind": "service",
+    "depends_on": [
+      "bq-warehouse"
+    ],
+    "state": "healthy"
+  }
+]

@@ -1,0 +1,166 @@
+{"timestamp": "2026-04-04T08:00:00Z", "service": "billing-api", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-04T08:20:00Z", "service": "billing-api", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-04T08:43:00Z", "service": "billing-api", "level": "INFO", "message": "request completed in 80ms"}
+{"timestamp": "2026-04-04T09:03:00Z", "service": "billing-db", "level": "INFO", "message": "gc pause 28ms"}
+{"timestamp": "2026-04-04T09:26:00Z", "service": "billing-api", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-04T09:49:00Z", "service": "billing-api", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-04T10:11:00Z", "service": "billing-db", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-04T10:31:00Z", "service": "billing-db", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-04T10:50:00Z", "service": "billing-api", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-04T11:05:00Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:05:22Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:05:45Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:06:00Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:06:05Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:06:25Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:06:34Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:06:53Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:07:00Z", "service": "billing-api", "level": "INFO", "message": "gc pause 10ms"}
+{"timestamp": "2026-04-04T11:07:01Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:07:23Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:07:26Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:07:44Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:07:54Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:08:14Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:08:25Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:08:39Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:08:50Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:09:00Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:09:16Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:09:23Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:09:47Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:09:48Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:10:07Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:10:16Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:10:32Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:10:43Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:11:01Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:11:08Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:11:23Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:11:41Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:11:51Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:12:12Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:12:21Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:12:42Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:12:47Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:13:07Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:13:09Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:13:36Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:13:39Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:13:56Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:14:09Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:14:25Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:14:44Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:14:49Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:15:12Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:15:13Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:15:39Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:15:44Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:16:02Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:16:09Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:16:24Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:16:35Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:16:45Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:17:08Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:17:14Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:17:35Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:17:42Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:18:10Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:18:11Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:18:31Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:18:38Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:18:56Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:19:13Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:19:25Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:19:39Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:19:50Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:20:04Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:20:14Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:20:32Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:20:36Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:21:02Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:21:03Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:21:26Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:21:29Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:21:56Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:21:56Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:22:24Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:22:30Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:22:46Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:23:02Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:23:10Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:23:27Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:23:34Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:23:53Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:24:04Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:24:25Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:24:26Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:24:52Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:24:58Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:25:12Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:25:25Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:25:37Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:25:59Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:26:00Z", "service": "billing-api", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-04T11:26:05Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:26:25Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:26:28Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:26:51Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:27:03Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:27:15Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:27:35Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:27:43Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:28:07Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:28:07Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:28:33Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:28:35Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:29:01Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:29:08Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:29:27Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:29:38Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:29:57Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:30:04Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:30:19Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:30:38Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:30:43Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:31:07Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:31:12Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:31:33Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:31:37Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:31:58Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:32:03Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:32:25Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:32:32Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:32:52Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:32:58Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:33:16Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:33:28Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:33:45Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:34:03Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:34:14Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:34:29Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:34:42Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:34:59Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:35:10Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:35:25Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:35:38Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:35:52Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:36:04Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:36:27Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:36:34Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:37:01Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:37:02Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:37:28Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:37:32Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:37:49Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:38:01Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:38:10Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:38:28Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:38:37Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:38:53Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:39:02Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:39:19Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:39:23Z", "service": "billing-db", "level": "ERROR", "message": "FATAL: remaining connection slots are reserved for non-replication superuser connections"}
+{"timestamp": "2026-04-04T11:39:47Z", "service": "billing-api", "level": "ERROR", "message": "cannot acquire connection from pool: pool exhausted after 30000ms"}
+{"timestamp": "2026-04-04T11:39:49Z", "service": "billing-db", "level": "ERROR", "message": "too many connections for role billing_app"}
+{"timestamp": "2026-04-04T11:45:00Z", "service": "billing-api", "level": "INFO", "message": "heartbeat received"}

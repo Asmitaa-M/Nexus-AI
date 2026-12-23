@@ -1,0 +1,144 @@
+{"timestamp": "2026-03-20T19:00:00Z", "service": "checkout-api", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-20T19:16:00Z", "service": "cloudsql-main", "level": "INFO", "message": "gc pause 24ms"}
+{"timestamp": "2026-03-20T19:29:00Z", "service": "inventory-service", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-20T19:44:00Z", "service": "checkout-api", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-20T20:02:00Z", "service": "inventory-service", "level": "INFO", "message": "gc pause 30ms"}
+{"timestamp": "2026-03-20T20:18:00Z", "service": "redis-cache", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-20T20:33:00Z", "service": "inventory-service", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-20T20:51:00Z", "service": "checkout-api", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-20T21:03:00Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:03:12Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:03:26Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:03:30Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:03:40Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:03:54Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:04:00Z", "service": "cloudsql-main", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-20T21:04:09Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:04:26Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:04:33Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:04:40Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:04:58Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:05:00Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:05:16Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:05:36Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:05:38Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:05:38Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:05:51Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:06:01Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:06:14Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:06:17Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:06:34Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:06:36Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:06:52Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:06:57Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:07:11Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:07:29Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:07:33Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:07:38Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:07:49Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:08:00Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:08:15Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:08:15Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:08:33Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:08:36Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:08:50Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:08:51Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:09:03Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:09:14Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:09:24Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:09:26Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:09:37Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:09:38Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:09:52Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:10:04Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:10:11Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:10:17Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:10:28Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:10:32Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:10:44Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:10:54Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:11:02Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:11:16Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:11:26Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:11:29Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:11:33Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:11:42Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:11:56Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:12:08Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:12:10Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:12:24Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:12:29Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:12:37Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:12:50Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:12:52Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:13:04Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:13:22Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:13:28Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:13:30Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:13:33Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:13:49Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:14:05Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:14:08Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:14:23Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:14:24Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:14:40Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:14:47Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:14:55Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:15:09Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:15:19Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:15:22Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:15:30Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:15:31Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:15:43Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:16:02Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:16:07Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:16:18Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:16:22Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:16:37Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:16:43Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:16:53Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:17:13Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:17:20Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:17:23Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:17:25Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:17:41Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:18:00Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:18:00Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:18:15Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:18:16Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:18:34Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:18:42Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:18:48Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:19:00Z", "service": "inventory-service", "level": "INFO", "message": "request completed in 36ms"}
+{"timestamp": "2026-03-20T21:19:08Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:19:18Z", "service": "inventory-service", "level": "WARNING", "message": "retrying database connection (attempt 3)"}
+{"timestamp": "2026-03-20T21:19:19Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:19:25Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:19:34Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:19:50Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:20:03Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:20:08Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:20:26Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:20:45Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:20:48Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:20:56Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:21:14Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:21:31Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:21:31Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:21:42Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:22:02Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:22:12Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:22:22Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:22:38Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:22:48Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:22:53Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:23:07Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:23:24Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:23:31Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:23:37Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:23:55Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:24:13Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:24:13Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}
+{"timestamp": "2026-03-20T21:24:25Z", "service": "inventory-service", "level": "ERROR", "message": "java.net.SocketTimeoutException: connect timed out connecting to cloudsql-main:5432"}
+{"timestamp": "2026-03-20T21:24:45Z", "service": "inventory-service", "level": "ERROR", "message": "HikariPool-1 - Connection is not available, request timed out after 30000ms"}
+{"timestamp": "2026-03-20T21:24:51Z", "service": "checkout-api", "level": "ERROR", "message": "InventoryUnavailable: reservation call to inventory-service failed"}

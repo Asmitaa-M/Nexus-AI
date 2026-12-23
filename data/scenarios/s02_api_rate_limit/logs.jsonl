@@ -1,0 +1,124 @@
+{"timestamp": "2026-03-12T13:00:00Z", "service": "checkout-api", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-12T13:13:00Z", "service": "orders-db", "level": "INFO", "message": "gc pause 19ms"}
+{"timestamp": "2026-03-12T13:26:00Z", "service": "checkout-api", "level": "INFO", "message": "request completed in 83ms"}
+{"timestamp": "2026-03-12T13:42:00Z", "service": "checkout-api", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-12T13:57:00Z", "service": "orders-db", "level": "INFO", "message": "request completed in 20ms"}
+{"timestamp": "2026-03-12T14:13:00Z", "service": "redis-cache", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-12T14:28:00Z", "service": "checkout-api", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-12T14:43:00Z", "service": "checkout-api", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-12T14:59:00Z", "service": "checkout-api", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-12T15:05:00Z", "service": "redis-cache", "level": "INFO", "message": "cache hit ratio 0.94"}
+{"timestamp": "2026-03-12T15:13:30Z", "service": "payment-gateway-ext", "level": "WARNING", "message": "client quota of 300 requests/s exceeded for merchant account; throttling enabled", "source": "vendor-status-feed"}
+{"timestamp": "2026-03-12T15:14:00Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:14:00Z", "service": "redis-cache", "level": "INFO", "message": "gc pause 7ms"}
+{"timestamp": "2026-03-12T15:14:21Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:14:46Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:15:08Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:15:29Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:15:47Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:16:05Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:16:30Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:16:51Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:17:00Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:17:06Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:17:27Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:17:43Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:17:49Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:18:11Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:18:26Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:18:31Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:18:49Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:19:09Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:19:16Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:19:27Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:19:45Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:20:01Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:20:07Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:20:32Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:20:42Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:20:56Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:21:21Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:21:25Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:21:44Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:22:02Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:22:14Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:22:23Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:22:43Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:22:59Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:23:05Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:23:22Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:23:39Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:23:43Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:24:05Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:24:20Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:24:30Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:24:45Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:25:08Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:25:10Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:25:26Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:25:45Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:25:58Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:26:07Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:26:29Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:26:44Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:26:51Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:27:00Z", "service": "checkout-api", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-12T15:27:10Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:27:25Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:27:33Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:27:42Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:28:07Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:28:18Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:28:23Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:28:38Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:28:59Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:28:59Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:29:18Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:29:33Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:29:43Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:29:50Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:30:08Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:30:25Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:30:26Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:30:42Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:31:02Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:31:09Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:31:19Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:31:37Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:31:58Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:32:02Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:32:20Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:32:41Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:32:48Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:32:59Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:33:18Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:33:35Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:33:43Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:34:03Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:34:19Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:34:21Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:34:40Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:34:59Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:35:09Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:35:19Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:35:41Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:35:59Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:35:59Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:36:19Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:36:34Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:36:41Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:36:58Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:37:16Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:37:29Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:37:37Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:37:58Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:38:11Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:38:21Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:38:45Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:39:01Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:39:05Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:39:25Z", "service": "checkout-api", "level": "WARNING", "message": "payment-gateway-ext responded 429 Too Many Requests; Retry-After: 30"}
+{"timestamp": "2026-03-12T15:39:46Z", "service": "checkout-api", "level": "WARNING", "message": "retry storm detected: 4.1 attempts per payment request"}
+{"timestamp": "2026-03-12T15:39:49Z", "service": "checkout-api", "level": "ERROR", "message": "PaymentTimeout after 3 retries calling payment-gateway-ext"}
+{"timestamp": "2026-03-12T15:44:00Z", "service": "orders-db", "level": "INFO", "message": "gc pause 25ms"}
+{"timestamp": "2026-03-12T16:00:00Z", "service": "redis-cache", "level": "INFO", "message": "gc pause 17ms"}

@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-03-10T08:41:00Z",
+    "resource": "crm-export",
+    "change_type": "job_config_update",
+    "actor": "crm-team-ci",
+    "description": "Export job output schema moved from version 2 to version 3 (new region_code field, normalized customer identifier column)."
+  }
+]

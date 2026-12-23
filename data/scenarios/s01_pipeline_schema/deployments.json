@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-03-10T07:30:00Z",
+    "service": "dashboard-api",
+    "version": "5.2.1",
+    "previous_version": "5.2.0",
+    "status": "success",
+    "author": "ci",
+    "description": "Minor UI copy changes."
+  }
+]

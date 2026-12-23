@@ -1,0 +1,15 @@
+{
+  "scenario_id": "s03_bad_deployment",
+  "title": "Profile page returns 500 errors",
+  "description": "A spike of HTTP 5xx on the profile service shortly after the morning release window.",
+  "signal": {
+    "signal_id": "SIG-1003",
+    "title": "user-profile-service 5xx rate 22%",
+    "description": "Error budget burn alert for the profile API.",
+    "service": "user-profile-service",
+    "observed_at": "2026-03-15T10:33:00Z",
+    "metric": "error_rate",
+    "observed_value": 22,
+    "baseline_value": 0.4
+  }
+}

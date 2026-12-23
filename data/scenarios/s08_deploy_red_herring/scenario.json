@@ -1,0 +1,15 @@
+{
+  "scenario_id": "s08_deploy_red_herring",
+  "title": "Orders API 5xx right after a release",
+  "description": "Error spike on the orders API a few minutes after a deployment.",
+  "signal": {
+    "signal_id": "SIG-1008",
+    "title": "orders-api 5xx rate 30% after release",
+    "description": "Error budget alert on the orders API.",
+    "service": "orders-api",
+    "observed_at": "2026-03-27T14:12:00Z",
+    "metric": "error_rate",
+    "observed_value": 30,
+    "baseline_value": 0.5
+  }
+}

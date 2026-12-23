@@ -1,0 +1,15 @@
+{
+  "scenario_id": "s01_pipeline_schema",
+  "title": "Nightly orders load wrote zero rows",
+  "description": "The orders ETL pipeline loaded no rows into the warehouse during its morning run.",
+  "signal": {
+    "signal_id": "SIG-1001",
+    "title": "orders-etl load produced 0 rows; pipeline run failed",
+    "description": "Morning batch load into the warehouse wrote no rows and the job reported failure.",
+    "service": "orders-etl",
+    "observed_at": "2026-03-10T09:12:00Z",
+    "metric": "rows_loaded",
+    "observed_value": 0,
+    "baseline_value": 12000
+  }
+}

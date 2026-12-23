@@ -1,0 +1,31 @@
+[
+  {
+    "name": "api-gateway",
+    "kind": "service",
+    "depends_on": [
+      "user-profile-service"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "user-profile-service",
+    "kind": "service",
+    "depends_on": [
+      "profiles-db",
+      "auth-service"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "profiles-db",
+    "kind": "cloud_sql",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "auth-service",
+    "kind": "service",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]

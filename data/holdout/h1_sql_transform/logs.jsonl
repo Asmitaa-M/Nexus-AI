@@ -1,0 +1,18 @@
+{"timestamp": "2026-04-02T03:00:00Z", "service": "dbt-runner", "level": "INFO", "message": "gc pause 30ms"}
+{"timestamp": "2026-04-02T03:20:00Z", "service": "dbt-runner", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-02T03:38:00Z", "service": "dbt-runner", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-02T03:59:00Z", "service": "bq-analytics", "level": "INFO", "message": "gc pause 25ms"}
+{"timestamp": "2026-04-02T04:21:00Z", "service": "dbt-runner", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-02T04:38:00Z", "service": "dbt-runner", "level": "INFO", "message": "gc pause 12ms"}
+{"timestamp": "2026-04-02T04:55:00Z", "service": "bq-analytics", "level": "INFO", "message": "gc pause 19ms"}
+{"timestamp": "2026-04-02T05:18:00Z", "service": "dbt-runner", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-02T05:38:00Z", "service": "dbt-runner", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-02T05:58:00Z", "service": "dbt-runner", "level": "INFO", "message": "request completed in 52ms"}
+{"timestamp": "2026-04-02T06:00:00Z", "service": "dbt-runner", "level": "ERROR", "message": "Query failed: Unrecognized name: net_amt at [14:7] in model daily_revenue"}
+{"timestamp": "2026-04-02T06:05:02Z", "service": "dbt-runner", "level": "ERROR", "message": "dbt run finished with 1 error: model daily_revenue SQL compilation error"}
+{"timestamp": "2026-04-02T06:10:05Z", "service": "dbt-runner", "level": "ERROR", "message": "Query failed: Unrecognized name: net_amt at [14:7] in model daily_revenue"}
+{"timestamp": "2026-04-02T06:15:07Z", "service": "dbt-runner", "level": "ERROR", "message": "dbt run finished with 1 error: model daily_revenue SQL compilation error"}
+{"timestamp": "2026-04-02T06:19:00Z", "service": "bq-analytics", "level": "INFO", "message": "gc pause 7ms"}
+{"timestamp": "2026-04-02T06:20:09Z", "service": "dbt-runner", "level": "ERROR", "message": "Query failed: Unrecognized name: net_amt at [14:7] in model daily_revenue"}
+{"timestamp": "2026-04-02T06:25:12Z", "service": "dbt-runner", "level": "ERROR", "message": "dbt run finished with 1 error: model daily_revenue SQL compilation error"}
+{"timestamp": "2026-04-02T06:42:00Z", "service": "dbt-runner", "level": "INFO", "message": "cache refreshed"}

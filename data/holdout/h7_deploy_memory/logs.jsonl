@@ -1,0 +1,39 @@
+{"timestamp": "2026-04-14T13:00:00Z", "service": "cart-service", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-14T13:21:00Z", "service": "session-store", "level": "INFO", "message": "request completed in 46ms"}
+{"timestamp": "2026-04-14T13:38:00Z", "service": "cart-service", "level": "INFO", "message": "gc pause 27ms"}
+{"timestamp": "2026-04-14T13:58:00Z", "service": "cart-service", "level": "INFO", "message": "request completed in 32ms"}
+{"timestamp": "2026-04-14T14:20:00Z", "service": "session-store", "level": "INFO", "message": "gc pause 8ms"}
+{"timestamp": "2026-04-14T14:40:00Z", "service": "cart-service", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-14T15:00:00Z", "service": "cart-service", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-14T15:23:00Z", "service": "session-store", "level": "INFO", "message": "request completed in 87ms"}
+{"timestamp": "2026-04-14T15:44:00Z", "service": "session-store", "level": "INFO", "message": "request completed in 71ms"}
+{"timestamp": "2026-04-14T16:07:00Z", "service": "session-store", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-14T16:20:00Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:20:44Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:21:29Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:22:12Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:22:55Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:23:38Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:24:19Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:25:03Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:25:50Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:26:38Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:27:00Z", "service": "cart-service", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-14T16:27:27Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:28:10Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:28:52Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:29:40Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:30:30Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:31:20Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:32:08Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:32:48Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:33:32Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:34:12Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:34:59Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:35:41Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:36:24Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:37:12Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:37:58Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:38:40Z", "service": "cart-service", "level": "ERROR", "message": "CrashLoopBackOff: back-off restarting failed container"}
+{"timestamp": "2026-04-14T16:39:25Z", "service": "cart-service", "level": "ERROR", "message": "container OOMKilled: memory limit 512Mi exceeded"}
+{"timestamp": "2026-04-14T16:44:00Z", "service": "session-store", "level": "INFO", "message": "heartbeat received"}

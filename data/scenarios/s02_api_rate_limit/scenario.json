@@ -1,0 +1,15 @@
+{
+  "scenario_id": "s02_api_rate_limit",
+  "title": "Checkout latency and payment failures",
+  "description": "Customers see slow checkout and failed payments during an afternoon sale.",
+  "signal": {
+    "signal_id": "SIG-1002",
+    "title": "checkout-api p95 latency 8x baseline; payment failures rising",
+    "description": "Latency alert and payment error alert fired together.",
+    "service": "checkout-api",
+    "observed_at": "2026-03-12T15:21:00Z",
+    "metric": "latency_p95_ms",
+    "observed_value": 2400,
+    "baseline_value": 300
+  }
+}

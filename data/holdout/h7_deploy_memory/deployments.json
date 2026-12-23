@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-04-14T15:50:00Z",
+    "service": "cart-service",
+    "version": "9.3.0",
+    "previous_version": "9.2.4",
+    "status": "success",
+    "author": "ci",
+    "description": "Enable item recommendations cache."
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-03-18T02:30:00Z",
+    "resource": "sa-report",
+    "change_type": "SetIamPolicy",
+    "actor": "admin@acme.example",
+    "description": "IAM policy updated on project acme-prod: removed roles/storage.objectViewer binding for sa-report@acme-prod.iam.gserviceaccount.com."
+  }
+]

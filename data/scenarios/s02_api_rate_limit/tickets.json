@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp": "2026-03-12T10:00:00Z",
+    "id": "MKT-88",
+    "title": "Flash sale goes live at 15:00 UTC",
+    "description": "Expect elevated traffic on checkout.",
+    "status": "scheduled",
+    "service": "checkout-api"
+  }
+]

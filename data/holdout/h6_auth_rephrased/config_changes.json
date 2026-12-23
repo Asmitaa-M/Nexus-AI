@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-04-12T04:05:00Z",
+    "resource": "sa-exports",
+    "change_type": "iam_binding_removed",
+    "actor": "platform-bot",
+    "description": "Binding removed for sa-exports@datalake-prod.iam.gserviceaccount.com: roles/storage.objectViewer on project datalake-prod."
+  }
+]

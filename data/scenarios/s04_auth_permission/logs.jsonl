@@ -1,0 +1,21 @@
+{"timestamp": "2026-03-17T23:00:00Z", "service": "report-generator", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-17T23:17:00Z", "service": "report-generator", "level": "INFO", "message": "gc pause 7ms"}
+{"timestamp": "2026-03-17T23:34:00Z", "service": "report-generator", "level": "INFO", "message": "request completed in 43ms"}
+{"timestamp": "2026-03-17T23:55:00Z", "service": "acme-reports-raw", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-18T00:17:00Z", "service": "bq-warehouse", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-18T00:40:00Z", "service": "acme-reports-raw", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-18T00:59:00Z", "service": "report-generator", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-18T01:20:00Z", "service": "report-generator", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-18T01:41:00Z", "service": "report-generator", "level": "INFO", "message": "gc pause 5ms"}
+{"timestamp": "2026-03-18T02:00:00Z", "service": "bq-warehouse", "level": "INFO", "message": "request completed in 52ms"}
+{"timestamp": "2026-03-18T02:20:00Z", "service": "report-generator", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-18T02:31:00Z", "service": "report-generator", "level": "ERROR", "message": "403 PERMISSION_DENIED: sa-report@acme-prod.iam.gserviceaccount.com does not have storage.objects.get access to bucket acme-reports-raw"}
+{"timestamp": "2026-03-18T02:31:05Z", "service": "report-generator", "level": "DEBUG", "message": "retrying with header Authorization: Bearer ya29.a0AfH6SMBexampleexampleexample1234567890 password=Sup3rS3cret!"}
+{"timestamp": "2026-03-18T02:33:26Z", "service": "report-generator", "level": "ERROR", "message": "Report job step fetch_inputs failed; aborting run"}
+{"timestamp": "2026-03-18T02:35:57Z", "service": "report-generator", "level": "ERROR", "message": "403 PERMISSION_DENIED: sa-report@acme-prod.iam.gserviceaccount.com does not have storage.objects.get access to bucket acme-reports-raw"}
+{"timestamp": "2026-03-18T02:38:22Z", "service": "report-generator", "level": "ERROR", "message": "Report job step fetch_inputs failed; aborting run"}
+{"timestamp": "2026-03-18T02:39:00Z", "service": "bq-warehouse", "level": "INFO", "message": "request completed in 84ms"}
+{"timestamp": "2026-03-18T02:40:55Z", "service": "report-generator", "level": "ERROR", "message": "403 PERMISSION_DENIED: sa-report@acme-prod.iam.gserviceaccount.com does not have storage.objects.get access to bucket acme-reports-raw"}
+{"timestamp": "2026-03-18T02:43:21Z", "service": "report-generator", "level": "ERROR", "message": "Report job step fetch_inputs failed; aborting run"}
+{"timestamp": "2026-03-18T02:45:56Z", "service": "report-generator", "level": "ERROR", "message": "403 PERMISSION_DENIED: sa-report@acme-prod.iam.gserviceaccount.com does not have storage.objects.get access to bucket acme-reports-raw"}
+{"timestamp": "2026-03-18T03:00:00Z", "service": "report-generator", "level": "INFO", "message": "health check ok"}

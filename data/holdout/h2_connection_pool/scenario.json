@@ -1,0 +1,15 @@
+{
+  "scenario_id": "h2_connection_pool",
+  "title": "Billing API slow",
+  "description": "connection slots",
+  "signal": {
+    "signal_id": "SIG-H2",
+    "title": "billing-api requests timing out under load",
+    "description": "",
+    "service": "billing-api",
+    "observed_at": "2026-04-04T11:20:00Z",
+    "metric": "latency_p95_ms",
+    "observed_value": 6000,
+    "baseline_value": 250
+  }
+}

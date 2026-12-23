@@ -1,0 +1,16 @@
+[
+  {
+    "name": "cart-service",
+    "kind": "service",
+    "depends_on": [
+      "session-store"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "session-store",
+    "kind": "memorystore",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]

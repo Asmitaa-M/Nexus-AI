@@ -1,0 +1,16 @@
+services:
+  dashboard:
+    build: .
+    ports: ["8501:8501"]
+    env_file: [.env.example]
+    volumes: ["nexus-data:/data"]
+    environment: { NEXUS_DB_PATH: /data/nexus.db }
+  api:
+    build: .
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports: ["8000:8000"]
+    env_file: [.env.example]
+    volumes: ["nexus-data:/data"]
+    environment: { NEXUS_DB_PATH: /data/nexus.db }
+volumes:
+  nexus-data: {}

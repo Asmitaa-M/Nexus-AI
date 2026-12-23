@@ -1,0 +1,14 @@
+{"timestamp": "2026-03-22T10:00:00Z", "service": "search-service", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-22T10:22:00Z", "service": "search-service", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-22T10:42:00Z", "service": "search-service", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-22T10:59:00Z", "service": "search-service", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-22T11:21:00Z", "service": "search-service", "level": "INFO", "message": "gc pause 18ms"}
+{"timestamp": "2026-03-22T11:44:00Z", "service": "search-service", "level": "INFO", "message": "gc pause 11ms"}
+{"timestamp": "2026-03-22T12:07:00Z", "service": "search-service", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-22T12:08:00Z", "service": "search-service", "level": "WARNING", "message": "slow query took 1.8s for term 'running shoes'"}
+{"timestamp": "2026-03-22T12:10:00Z", "service": "search-service", "level": "WARNING", "message": "GC pause 900ms; memory pressure on node search-2"}
+{"timestamp": "2026-03-22T12:16:00Z", "service": "search-service", "level": "WARNING", "message": "upstream call to ranking-service timed out once"}
+{"timestamp": "2026-03-22T12:27:00Z", "service": "search-service", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-22T12:48:00Z", "service": "search-service", "level": "INFO", "message": "gc pause 10ms"}
+{"timestamp": "2026-03-22T13:08:00Z", "service": "search-service", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-22T13:27:00Z", "service": "search-service", "level": "INFO", "message": "cache refreshed"}

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "checkout-api",
+    "kind": "service",
+    "depends_on": [
+      "inventory-service"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "inventory-service",
+    "kind": "service",
+    "depends_on": [
+      "cloudsql-main",
+      "fw-allow-sql-ingress",
+      "redis-cache"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "cloudsql-main",
+    "kind": "cloud_sql",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "fw-allow-sql-ingress",
+    "kind": "firewall_rule",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "redis-cache",
+    "kind": "memorystore",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]

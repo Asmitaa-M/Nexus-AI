@@ -1,0 +1,15 @@
+{
+  "scenario_id": "s06_ambiguous_latency",
+  "title": "Intermittent search slowness",
+  "description": "Search feels slow at times; little telemetry is available and signals disagree.",
+  "signal": {
+    "signal_id": "SIG-1006",
+    "title": "search-service latency elevated intermittently",
+    "description": "A few users report slow search results.",
+    "service": "search-service",
+    "observed_at": "2026-03-22T12:15:00Z",
+    "metric": "latency_p95_ms",
+    "observed_value": 900,
+    "baseline_value": 450
+  }
+}

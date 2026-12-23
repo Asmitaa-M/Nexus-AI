@@ -1,0 +1,23 @@
+[
+  {
+    "name": "exports-worker",
+    "kind": "job",
+    "depends_on": [
+      "datalake-bucket",
+      "sa-exports"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "datalake-bucket",
+    "kind": "gcs",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "sa-exports",
+    "kind": "service_account",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]

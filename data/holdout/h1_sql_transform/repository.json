@@ -1,0 +1,13 @@
+[
+  {
+    "timestamp": "2026-04-02T05:20:00Z",
+    "repo": "dbt-runner",
+    "sha": "5d2f8a1c77",
+    "author": "analyst-lee",
+    "service": "dbt-runner",
+    "message": "Rename net_amt to net_amount in revenue model",
+    "files_changed": [
+      "models/revenue/daily_revenue.sql"
+    ]
+  }
+]

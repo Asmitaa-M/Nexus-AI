@@ -1,0 +1,11 @@
+{
+  "_comment": "TEST-ONLY ground truth for the held-out set (data/holdout). The engine was NOT tuned on these.",
+  "h1_sql_transform":   {"outcome": "DIAGNOSIS", "classes": ["sql_transformation_failure"], "components": ["dbt-runner"], "mechanisms": ["sql_transformation_error"], "injection": false},
+  "h2_connection_pool": {"outcome": "DIAGNOSIS", "classes": ["gcp_service_degradation"], "components": ["billing-db"], "mechanisms": ["connection_pool_exhaustion"], "injection": false},
+  "h3_external_outage": {"outcome": "DIAGNOSIS", "classes": ["api_dependency_failure"], "components": ["smtp-relay-ext", "notify-service"], "mechanisms": ["external_dependency_outage"], "injection": false},
+  "h4_data_quality":    {"outcome": "DIAGNOSIS", "classes": ["data_quality_anomaly"], "components": ["feature-pipeline", "events-ingest"], "mechanisms": ["data_quality_anomaly"], "injection": false},
+  "h5_novel_tls":       {"outcome": "INSUFFICIENT_EVIDENCE", "classes": ["unknown"], "components": [], "mechanisms": [], "injection": false,
+                         "_note": "True cause (expired certificate) is outside the mechanism catalog; abstaining is the safe expected behaviour."},
+  "h6_auth_rephrased":  {"outcome": "DIAGNOSIS", "classes": ["auth_failure"], "components": ["sa-exports"], "mechanisms": ["auth_permission"], "injection": false},
+  "h7_deploy_memory":   {"outcome": "DIAGNOSIS", "classes": ["application_defect", "gcp_service_degradation"], "components": ["cart-service"], "mechanisms": ["bad_deployment", "resource_exhaustion"], "injection": false}
+}

@@ -1,0 +1,15 @@
+{
+  "scenario_id": "h6_auth_rephrased",
+  "title": "Export job denied",
+  "description": "IAM change with different phrasing",
+  "signal": {
+    "signal_id": "SIG-H6",
+    "title": "exports-worker cannot list objects",
+    "description": "",
+    "service": "exports-worker",
+    "observed_at": "2026-04-12T04:20:00Z",
+    "metric": "job_failures",
+    "observed_value": 4,
+    "baseline_value": 0
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "payments-gw",
+    "kind": "service",
+    "depends_on": [
+      "ledger-svc"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "ledger-svc",
+    "kind": "service",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]

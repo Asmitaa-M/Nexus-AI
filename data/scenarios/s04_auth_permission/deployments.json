@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-03-17T17:00:00Z",
+    "service": "report-generator",
+    "version": "1.9.0",
+    "previous_version": "1.8.3",
+    "status": "success",
+    "author": "ci",
+    "description": "Add PDF footer."
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "scenario_id": "s04_auth_permission",
+  "title": "Report generation failing overnight",
+  "description": "The nightly report job stopped producing output.",
+  "signal": {
+    "signal_id": "SIG-1004",
+    "title": "report-generator job failing; reports missing",
+    "description": "No report files produced since 02:30 UTC.",
+    "service": "report-generator",
+    "observed_at": "2026-03-18T02:47:00Z",
+    "metric": "job_failures",
+    "observed_value": 6,
+    "baseline_value": 0
+  }
+}

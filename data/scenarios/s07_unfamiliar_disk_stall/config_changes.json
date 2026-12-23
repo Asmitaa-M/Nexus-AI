@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-03-25T03:15:00Z",
+    "resource": "log-aggregator",
+    "change_type": "retention_policy",
+    "actor": "compliance-bot",
+    "description": "Log retention changed from 7 days to 90 days and volume rotation disabled for /var/log/agg (compliance request)."
+  }
+]

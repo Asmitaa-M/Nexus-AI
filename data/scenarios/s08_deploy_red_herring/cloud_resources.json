@@ -1,0 +1,23 @@
+[
+  {
+    "name": "orders-api",
+    "kind": "service",
+    "depends_on": [
+      "cache-service",
+      "orders-db"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "cache-service",
+    "kind": "memorystore",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "orders-db",
+    "kind": "cloud_sql",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]

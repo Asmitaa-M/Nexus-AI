@@ -1,0 +1,23 @@
+[
+  {
+    "name": "notify-service",
+    "kind": "service",
+    "depends_on": [
+      "smtp-relay-ext",
+      "notify-queue"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "smtp-relay-ext",
+    "kind": "external_api",
+    "depends_on": [],
+    "state": "healthy"
+  },
+  {
+    "name": "notify-queue",
+    "kind": "pubsub",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]

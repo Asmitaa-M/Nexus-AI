@@ -1,0 +1,15 @@
+{
+  "scenario_id": "s05_db_connectivity",
+  "title": "Inventory lookups timing out",
+  "description": "Checkout cannot reserve stock; inventory calls fail.",
+  "signal": {
+    "signal_id": "SIG-1005",
+    "title": "inventory-service errors: cannot reach database; checkout blocked",
+    "description": "Error rate on inventory-service jumped; checkout reservations failing.",
+    "service": "inventory-service",
+    "observed_at": "2026-03-20T21:09:00Z",
+    "metric": "error_rate",
+    "observed_value": 41,
+    "baseline_value": 0.5
+  }
+}

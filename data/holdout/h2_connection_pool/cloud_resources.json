@@ -1,0 +1,16 @@
+[
+  {
+    "name": "billing-api",
+    "kind": "service",
+    "depends_on": [
+      "billing-db"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "billing-db",
+    "kind": "cloud_sql",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]

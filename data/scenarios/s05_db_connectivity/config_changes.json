@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-03-20T21:02:00Z",
+    "resource": "fw-allow-sql-ingress",
+    "change_type": "firewall_rule_update",
+    "actor": "netops-automation",
+    "description": "Source ranges on firewall rule changed from 10.20.0.0/16 to 10.30.0.0/16 (network cleanup NET-482)."
+  }
+]

@@ -1,0 +1,18 @@
+{"timestamp": "2026-03-10T07:00:00Z", "service": "dashboard-api", "level": "INFO", "message": "gc pause 6ms"}
+{"timestamp": "2026-03-10T07:13:00Z", "service": "crm-export", "level": "INFO", "message": "request completed in 56ms"}
+{"timestamp": "2026-03-10T07:27:00Z", "service": "bq-warehouse", "level": "INFO", "message": "request completed in 29ms"}
+{"timestamp": "2026-03-10T07:40:00Z", "service": "orders-etl", "level": "INFO", "message": "gc pause 29ms"}
+{"timestamp": "2026-03-10T07:54:00Z", "service": "crm-export", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-10T08:07:00Z", "service": "bq-warehouse", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-10T08:10:00Z", "service": "bq-warehouse", "level": "WARNING", "message": "slot utilization at 71% for reservation analytics"}
+{"timestamp": "2026-03-10T08:22:00Z", "service": "bq-warehouse", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-10T08:39:00Z", "service": "dashboard-api", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-10T08:45:00Z", "service": "crm-export", "level": "INFO", "message": "export completed: 48213 records written to gs://landing/crm/crm_20260310.avro"}
+{"timestamp": "2026-03-10T08:52:00Z", "service": "bq-warehouse", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-03-10T09:04:00Z", "service": "bq-warehouse", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-03-10T09:05:00Z", "service": "orders-etl", "level": "ERROR", "message": "SchemaValidationError: expected column 'customer_id' (STRING) not present in input gs://landing/crm/crm_20260310.avro; found columns [cust_id, region_code, order_ref, amount]"}
+{"timestamp": "2026-03-10T09:07:34Z", "service": "orders-etl", "level": "ERROR", "message": "Load job aborted: 0 rows written to bq-warehouse.orders_fact"}
+{"timestamp": "2026-03-10T09:10:02Z", "service": "orders-etl", "level": "ERROR", "message": "SchemaValidationError: expected column 'customer_id' (STRING) not present in input gs://landing/crm/crm_20260310.avro; found columns [cust_id, region_code, order_ref, amount]"}
+{"timestamp": "2026-03-10T09:12:20Z", "service": "orders-etl", "level": "ERROR", "message": "Pipeline run 20260310-0900 marked FAILED after 3 validation errors"}
+{"timestamp": "2026-03-10T09:18:00Z", "service": "orders-etl", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-03-10T09:30:00Z", "service": "dashboard-api", "level": "INFO", "message": "heartbeat received"}

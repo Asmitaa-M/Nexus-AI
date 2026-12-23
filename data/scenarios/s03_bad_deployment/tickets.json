@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2026-03-15T10:40:00Z",
+    "id": "SUP-2210",
+    "title": "Customers see error on profile page",
+    "description": "Multiple reports since around 10:30 UTC.",
+    "status": "open",
+    "service": "user-profile-service"
+  },
+  {
+    "timestamp": "2026-03-14T16:00:00Z",
+    "id": "DBA-45",
+    "title": "profiles-db failover drill scheduled for next quarter",
+    "description": "No action required now.",
+    "status": "planned",
+    "service": "profiles-db"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "scenario_id": "h5_novel_tls",
+  "title": "Mesh handshakes failing",
+  "description": "certificate problem the catalog does not cover",
+  "signal": {
+    "signal_id": "SIG-H5",
+    "title": "payments-mesh calls failing with handshake errors",
+    "description": "",
+    "service": "payments-gw",
+    "observed_at": "2026-04-10T13:05:00Z",
+    "metric": null,
+    "observed_value": null,
+    "baseline_value": null
+  }
+}

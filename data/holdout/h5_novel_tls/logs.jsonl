@@ -1,0 +1,70 @@
+{"timestamp": "2026-04-10T11:00:00Z", "service": "ledger-svc", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-10T11:23:00Z", "service": "ledger-svc", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-10T11:42:00Z", "service": "payments-gw", "level": "INFO", "message": "cache refreshed"}
+{"timestamp": "2026-04-10T12:01:00Z", "service": "payments-gw", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-10T12:24:00Z", "service": "ledger-svc", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-10T12:44:00Z", "service": "ledger-svc", "level": "INFO", "message": "health check ok"}
+{"timestamp": "2026-04-10T13:00:00Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:00:16Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:00:34Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:00:51Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:01:10Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:01:26Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:01:43Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:02:02Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:02:18Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:02:38Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:03:00Z", "service": "payments-gw", "level": "INFO", "message": "heartbeat received"}
+{"timestamp": "2026-04-10T13:03:03Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:03:25Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:03:48Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:04:09Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:04:30Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:04:53Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:05:14Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:05:34Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:05:55Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:06:18Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:06:43Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:06:58Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:07:23Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:07:42Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:07:57Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:08:15Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:08:38Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:08:53Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:09:17Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:09:39Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:09:57Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:10:12Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:10:33Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:10:51Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:11:07Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:11:30Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:11:55Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:12:16Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:12:34Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:12:52Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:13:10Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:13:31Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:13:48Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:14:07Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:14:27Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:14:42Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:14:58Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:15:19Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:15:38Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:15:58Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:16:18Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:16:42Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:17:00Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:17:18Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:17:40Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:17:57Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:18:14Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:18:32Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:18:51Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:19:14Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:19:31Z", "service": "payments-gw", "level": "ERROR", "message": "x509: certificate has expired or is not yet valid calling ledger-svc"}
+{"timestamp": "2026-04-10T13:19:53Z", "service": "payments-gw", "level": "ERROR", "message": "handshake failure establishing mutual session"}
+{"timestamp": "2026-04-10T13:23:00Z", "service": "payments-gw", "level": "INFO", "message": "request completed in 55ms"}

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "feature-pipeline",
+    "kind": "pipeline",
+    "depends_on": [
+      "events-ingest"
+    ],
+    "state": "healthy"
+  },
+  {
+    "name": "events-ingest",
+    "kind": "pubsub",
+    "depends_on": [],
+    "state": "healthy"
+  }
+]
