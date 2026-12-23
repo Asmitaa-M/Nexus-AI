@@ -133,3 +133,5 @@ export const api = {
   exportHtmlUrl: (id: string) =>
     `${API_URL}/api/investigations/${encodeURIComponent(id)}/export.html`,
 };
+
+
